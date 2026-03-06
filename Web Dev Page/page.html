@@ -1,0 +1,2111 @@
+﻿<!doctype html>
+<html lang="en-US">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+
+	<title>Web Development &#8211; codexconquer.com</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="codexconquer.com &raquo; Feed" href="https://codexconquer.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="codexconquer.com &raquo; Comments Feed" href="https://codexconquer.com/comments/feed/" />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://codexconquer.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcodexconquer.com%2Fweb-development%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://codexconquer.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcodexconquer.com%2Fweb-development%2F&#038;format=xml" />
+<style id='wp-img-auto-sizes-contain-inline-css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+
+<style id='wp-emoji-styles-inline-css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--font-family--inter: "Inter", sans-serif;--wp--preset--font-family--cardo: Cardo;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://codexconquer.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.5' media='all' />
+<link rel='stylesheet' id='sr7css-css' href='//codexconquer.com/wp-content/plugins/revslider/public/css/sr7.css?ver=6.7.21' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=10.5.2' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=10.5.2' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=10.5.2' media='all' />
+<style id='woocommerce-inline-inline-css'>
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='hostinger-reach-subscription-block-css' href='https://codexconquer.com/wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription.css?ver=1771702687' media='all' />
+<link rel='stylesheet' id='binsro-google-fonts-css' href='https://fonts.googleapis.com/css?family=Inter%3A100%2C200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%7CUnbounded%3A200%2C300%2C400%2C500%2C600%2C700%2C800%2C900%7CSpace+Grotesk%3A300%2C400%2C500%2C600%2C700&#038;subset=latin' media='all' />
+<link rel='stylesheet' id='bootstrap-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/bootstrap.min.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='flaticon_bi-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/flaticon_aina.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/fontawesome.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='custom-animation-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/animate.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='binsro-global-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/global.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='binsro-swiper-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/swiper.min.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='magnific-popup-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/magnific-popup.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='binsro-main-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/style.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='woocommerce-style-css' href='https://codexconquer.com/wp-content/themes/haptic/woocommerce/woocommerce.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='binsro-style-css' href='https://codexconquer.com/wp-content/themes/haptic/style.css?ver=6.9.1' media='all' />
+<link rel='stylesheet' id='binsro-theme-custom-style-css' href='https://codexconquer.com/wp-content/themes/haptic/assets/css/custom-style.css?ver=6.9.1' media='all' />
+<style id='binsro-theme-custom-style-inline-css'>
+
+        :root {
+            --base-color: #6D55E9
+        }
+        
+        :root {
+            --clr-hover-primary: #FF3838
+        }
+        
+        :root {
+            --primary-color-8: #FF3838;
+            --base-color2: #FF3838;
+        }
+        
+        :root {
+            --hap-gradient-color: linear-gradient( 90deg, #5956f0 0%, #ff50b8 100%);
+        }
+
+        
+        :root {
+            --home-9-gd-color: linear-gradient(90deg, #B60B0B 0%, #FF3838 100%);
+        }
+
+        
+        :root {
+            --home-9-primary: #B60B0B;
+        }
+
+        
+        :root {
+            --home-9-secondary: #C10909;
+        }
+
+        
+        :root {
+            --hap-base-color: #6d55e9;
+        }
+
+        
+/*# sourceURL=binsro-theme-custom-style-inline-css */
+</style>
+<link rel='stylesheet' id='elementor-icons-css' href='https://codexconquer.com/wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.47.0' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://codexconquer.com/wp-content/uploads/elementor/css/custom-frontend.min.css?ver=1771702726' media='all' />
+<link rel='stylesheet' id='elementor-post-5-css' href='https://codexconquer.com/wp-content/uploads/elementor/css/post-5.css?ver=1771702726' media='all' />
+<link rel='stylesheet' id='widget-image-css' href='https://codexconquer.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.35.5' media='all' />
+<link rel='stylesheet' id='widget-heading-css' href='https://codexconquer.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.35.5' media='all' />
+<link rel='stylesheet' id='elementor-post-3018-css' href='https://codexconquer.com/wp-content/uploads/elementor/css/post-3018.css?ver=1771702882' media='all' />
+<link rel='stylesheet' id='eael-general-css' href='https://codexconquer.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/css/view/general.min.css?ver=6.5.11' media='all' />
+<link rel='stylesheet' id='elementor-gf-roboto-css' href='https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-gf-robotoslab-css' href='https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-gf-inter-css' href='https://fonts.googleapis.com/css?family=Inter:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-gf-spacegrotesk-css' href='https://fonts.googleapis.com/css?family=Space+Grotesk:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<script src="//codexconquer.com/wp-content/plugins/revslider/public/js/libs/tptools.js?ver=6.7.21" id="tp-tools-js" async data-wp-strategy="async"></script>
+<script src="//codexconquer.com/wp-content/plugins/revslider/public/js/sr7.js?ver=6.7.21" id="sr7-js" async data-wp-strategy="async"></script>
+<script src="https://codexconquer.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script src="https://codexconquer.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.10.5.2" id="wc-jquery-blockui-js" defer data-wp-strategy="defer"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://codexconquer.com/?page_id=8","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=10.5.2" id="wc-add-to-cart-js" defer data-wp-strategy="defer"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.10.5.2" id="wc-js-cookie-js" defer data-wp-strategy="defer"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=10.5.2" id="woocommerce-js" defer data-wp-strategy="defer"></script>
+<link rel="https://api.w.org/" href="https://codexconquer.com/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://codexconquer.com/wp-json/wp/v2/pages/3018" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://codexconquer.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.9.1" />
+<meta name="generator" content="WooCommerce 10.5.2" />
+<link rel="canonical" href="https://codexconquer.com/web-development/" />
+<link rel='shortlink' href='https://codexconquer.com/?p=3018' />
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Elementor 3.35.5; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+					<style type="text/css">
+					.site-title a,
+			.site-description {
+				color: #044191;
+			}
+				</style>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<meta name="generator" content="Powered by Slider Revolution 6.7.21 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<style class='wp-fonts-local'>
+@font-face{font-family:Inter;font-style:normal;font-weight:300 900;font-display:fallback;src:url('https://codexconquer.com/wp-content/plugins/woocommerce/assets/fonts/Inter-VariableFont_slnt,wght.woff2') format('woff2');font-stretch:normal;}
+@font-face{font-family:Cardo;font-style:normal;font-weight:400;font-display:fallback;src:url('https://codexconquer.com/wp-content/plugins/woocommerce/assets/fonts/cardo_normal_400.woff2') format('woff2');}
+</style>
+<link rel="icon" href="https://codexconquer.com/wp-content/uploads/2025/12/cropped-WHY_YOU_CAN_T_AFFORD_TO_BE_INVISIBLE_xcxzl2-2-32x32.png" sizes="32x32" />
+<link rel="icon" href="https://codexconquer.com/wp-content/uploads/2025/12/cropped-WHY_YOU_CAN_T_AFFORD_TO_BE_INVISIBLE_xcxzl2-2-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://codexconquer.com/wp-content/uploads/2025/12/cropped-WHY_YOU_CAN_T_AFFORD_TO_BE_INVISIBLE_xcxzl2-2-180x180.png" />
+<meta name="msapplication-TileImage" content="https://codexconquer.com/wp-content/uploads/2025/12/cropped-WHY_YOU_CAN_T_AFFORD_TO_BE_INVISIBLE_xcxzl2-2-270x270.png" />
+<script>
+	window._tpt			??= {};
+	window.SR7			??= {};
+	_tpt.R				??= {};
+	_tpt.R.fonts		??= {};
+	_tpt.R.fonts.customFonts??= {};
+	SR7.devMode			=  false;
+	SR7.F 				??= {};
+	SR7.G				??= {};
+	SR7.LIB				??= {};
+	SR7.E				??= {};
+	SR7.E.gAddons		??= {};
+	SR7.E.php 			??= {};
+	SR7.E.nonce			= 'a44fdccd32';
+	SR7.E.ajaxurl		= 'https://codexconquer.com/wp-admin/admin-ajax.php';
+	SR7.E.resturl		= 'https://codexconquer.com/wp-json/';
+	SR7.E.slug_path		= 'revslider/revslider.php';
+	SR7.E.slug			= 'revslider';
+	SR7.E.plugin_url	= 'https://codexconquer.com/wp-content/plugins/revslider/';
+	SR7.E.wp_plugin_url = 'https://codexconquer.com/wp-content/plugins/';
+	SR7.E.revision		= '6.7.21';
+	SR7.E.fontBaseUrl	= '';
+	SR7.G.breakPoints 	= [1240,1024,778,480];
+	SR7.E.modules 		= ['module','page','slide','layer','draw','animate','srtools','canvas','defaults','carousel','navigation','media','modifiers','migration'];
+	SR7.E.libs 			= ['WEBGL'];
+	SR7.E.css 			= ['csslp','cssbtns','cssfilters','cssnav','cssmedia'];
+	SR7.E.resources		= {};
+	SR7.JSON			??= {};
+/*! Slider Revolution 7.0 - Page Processor */
+!function(){"use strict";window.SR7??={},window._tpt??={},SR7.version="Slider Revolution 6.7.16",_tpt.getWinDim=function(t){_tpt.screenHeightWithUrlBar??=window.innerHeight;let e=SR7.F?.modal?.visible&&SR7.M[SR7.F.module.getIdByAlias(SR7.F.modal.requested)];_tpt.scrollBar=window.innerWidth!==document.documentElement.clientWidth||e&&window.innerWidth!==e.c.module.clientWidth,_tpt.winW=window.innerWidth-(_tpt.scrollBar||"prepare"==t?_tpt.scrollBarW??_tpt.mesureScrollBar():0),_tpt.winH=window.innerHeight,_tpt.winWAll=document.documentElement.clientWidth},_tpt.getResponsiveLevel=function(t,e){SR7.M[e];return _tpt.closestGE(t,_tpt.winWAll)},_tpt.mesureScrollBar=function(){let t=document.createElement("div");return t.className="RSscrollbar-measure",t.style.width="100px",t.style.height="100px",t.style.overflow="scroll",t.style.position="absolute",t.style.top="-9999px",document.body.appendChild(t),_tpt.scrollBarW=t.offsetWidth-t.clientWidth,document.body.removeChild(t),_tpt.scrollBarW},_tpt.loadCSS=async function(t,e,s){return s?_tpt.R.fonts.required[e].status=1:(_tpt.R[e]??={},_tpt.R[e].status=1),new Promise(((n,i)=>{if(_tpt.isStylesheetLoaded(t))s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,n();else{const l=document.createElement("link");l.rel="stylesheet";let o="text",r="css";l["type"]=o+"/"+r,l.href=t,l.onload=()=>{s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,n()},l.onerror=()=>{s?_tpt.R.fonts.required[e].status=3:_tpt.R[e].status=3,i(new Error(`Failed to load CSS: ${t}`))},document.head.appendChild(l)}}))},_tpt.addContainer=function(t){const{tag:e="div",id:s,class:n,datas:i,textContent:l,iHTML:o}=t,r=document.createElement(e);if(s&&""!==s&&(r.id=s),n&&""!==n&&(r.className=n),i)for(const[t,e]of Object.entries(i))"style"==t?r.style.cssText=e:r.setAttribute(`data-${t}`,e);return l&&(r.textContent=l),o&&(r.innerHTML=o),r},_tpt.collector=function(){return{fragment:new DocumentFragment,add(t){var e=_tpt.addContainer(t);return this.fragment.appendChild(e),e},append(t){t.appendChild(this.fragment)}}},_tpt.isStylesheetLoaded=function(t){let e=t.split("?")[0];return Array.from(document.querySelectorAll('link[rel="stylesheet"], link[rel="preload"]')).some((t=>t.href.split("?")[0]===e))},_tpt.preloader={requests:new Map,preloaderTemplates:new Map,show:function(t,e){if(!e||!t)return;const{type:s,color:n}=e;if(s<0||"off"==s)return;const i=`preloader_${s}`;let l=this.preloaderTemplates.get(i);l||(l=this.build(s,n),this.preloaderTemplates.set(i,l)),this.requests.has(t)||this.requests.set(t,{count:0});const o=this.requests.get(t);clearTimeout(o.timer),o.count++,1===o.count&&(o.timer=setTimeout((()=>{o.preloaderClone=l.cloneNode(!0),o.anim&&o.anim.kill(),void 0!==_tpt.gsap?o.anim=_tpt.gsap.fromTo(o.preloaderClone,1,{opacity:0},{opacity:1}):o.preloaderClone.classList.add("sr7-fade-in"),t.appendChild(o.preloaderClone)}),150))},hide:function(t){if(!this.requests.has(t))return;const e=this.requests.get(t);e.count--,e.count<0&&(e.count=0),e.anim&&e.anim.kill(),0===e.count&&(clearTimeout(e.timer),e.preloaderClone&&(e.preloaderClone.classList.remove("sr7-fade-in"),e.anim=_tpt.gsap.to(e.preloaderClone,.3,{opacity:0,onComplete:function(){e.preloaderClone.remove()}})))},state:function(t){if(!this.requests.has(t))return!1;return this.requests.get(t).count>0},build:(t,e="#ffffff",s="")=>{if(t<0||"off"===t)return null;const n=parseInt(t);if(t="prlt"+n,isNaN(n))return null;if(_tpt.loadCSS(SR7.E.plugin_url+"public/css/preloaders/t"+n+".css","preloader_"+t),isNaN(n)||n<6){const i=`background-color:${e}`,l=1===n||2==n?i:"",o=3===n||4==n?i:"",r=_tpt.collector();["dot1","dot2","bounce1","bounce2","bounce3"].forEach((t=>r.add({tag:"div",class:t,datas:{style:o}})));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`,datas:{style:l}});return r.append(d),d}{let i={};if(7===n){let t;e.startsWith("#")?(t=e.replace("#",""),t=`rgba(${parseInt(t.substring(0,2),16)}, ${parseInt(t.substring(2,4),16)}, ${parseInt(t.substring(4,6),16)}, `):e.startsWith("rgb")&&(t=e.slice(e.indexOf("(")+1,e.lastIndexOf(")")).split(",").map((t=>t.trim())),t=`rgba(${t[0]}, ${t[1]}, ${t[2]}, `),t&&(i.style=`border-top-color: ${t}0.65); border-bottom-color: ${t}0.15); border-left-color: ${t}0.65); border-right-color: ${t}0.15)`)}else 12===n&&(i.style=`background:${e}`);const l=[10,0,4,2,5,9,0,4,4,2][n-6],o=_tpt.collector(),r=o.add({tag:"div",class:"sr7-prl-inner",datas:i});Array.from({length:l}).forEach((()=>r.appendChild(o.add({tag:"span",datas:{style:`background:${e}`}}))));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`});return o.append(d),d}}},SR7.preLoader={show:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.show(e||SR7.M[t].c.module,SR7.M[t]?.settings?.pLoader??{color:"#fff",type:10})},hide:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.hide(e||SR7.M[t].c.module)},state:(t,e)=>_tpt.preloader.state(e||SR7.M[t].c.module)},_tpt.prepareModuleHeight=function(t){window.SR7.M??={},window.SR7.M[t.id]??={},"ignore"==t.googleFont&&(SR7.E.ignoreGoogleFont=!0);let e=window.SR7.M[t.id];if(null==_tpt.scrollBarW&&_tpt.mesureScrollBar(),e.c??={},e.states??={},e.settings??={},e.settings.size??={},t.fixed&&(e.settings.fixed=!0),e.c.module=document.getElementById(t.id),e.c.adjuster=e.c.module.getElementsByTagName("sr7-adjuster")[0],e.c.content=e.c.module.getElementsByTagName("sr7-content")[0],"carousel"==t.type&&(e.c.carousel=e.c.content.getElementsByTagName("sr7-carousel")[0]),null==e.c.module||null==e.c.module)return;t.plType&&t.plColor&&(e.settings.pLoader={type:t.plType,color:t.plColor}),void 0!==t.plType&&"off"!==t.plType&&SR7.preLoader.show(t.id,e.c.module),_tpt.winW||_tpt.getWinDim("prepare"),_tpt.getWinDim();let s=""+e.c.module.dataset?.modal;"modal"==s||"true"==s||"undefined"!==s&&"false"!==s||(e.settings.size.fullWidth=t.size.fullWidth,e.LEV??=_tpt.getResponsiveLevel(window.SR7.G.breakPoints,t.id),t.vpt=_tpt.fillArray(t.vpt,5),e.settings.vPort=t.vpt[e.LEV],void 0!==t.el&&"720"==t.el[4]&&t.gh[4]!==t.el[4]&&"960"==t.el[3]&&t.gh[3]!==t.el[3]&&"768"==t.el[2]&&t.gh[2]!==t.el[2]&&delete t.el,e.settings.size.height=null==t.el||null==t.el[e.LEV]||0==t.el[e.LEV]||"auto"==t.el[e.LEV]?_tpt.fillArray(t.gh,5,-1):_tpt.fillArray(t.el,5,-1),e.settings.size.width=_tpt.fillArray(t.gw,5,-1),e.settings.size.minHeight=_tpt.fillArray(t.mh??[0],5,-1),e.cacheSize={fullWidth:e.settings.size?.fullWidth,fullHeight:e.settings.size?.fullHeight},void 0!==t.off&&(t.off?.t&&(e.settings.size.m??={})&&(e.settings.size.m.t=t.off.t),t.off?.b&&(e.settings.size.m??={})&&(e.settings.size.m.b=t.off.b),t.off?.l&&(e.settings.size.p??={})&&(e.settings.size.p.l=t.off.l),t.off?.r&&(e.settings.size.p??={})&&(e.settings.size.p.r=t.off.r),e.offsetPrepared=!0),_tpt.updatePMHeight(t.id,t,!0))},_tpt.updatePMHeight=(t,e,s)=>{let n=SR7.M[t];var i=n.settings.size.fullWidth?_tpt.winW:n.c.module.parentNode.offsetWidth;i=0===i||isNaN(i)?_tpt.winW:i;let l=n.settings.size.width[n.LEV]||n.settings.size.width[n.LEV++]||n.settings.size.width[n.LEV--]||i,o=n.settings.size.height[n.LEV]||n.settings.size.height[n.LEV++]||n.settings.size.height[n.LEV--]||0,r=n.settings.size.minHeight[n.LEV]||n.settings.size.minHeight[n.LEV++]||n.settings.size.minHeight[n.LEV--]||0;if(o="auto"==o?0:o,o=parseInt(o),"carousel"!==e.type&&(i-=parseInt(e.onw??0)||0),n.MP=!n.settings.size.fullWidth&&i<l||_tpt.winW<l?Math.min(1,i/l):1,e.size.fullScreen||e.size.fullHeight){let t=parseInt(e.fho)||0,s=(""+e.fho).indexOf("%")>-1;e.newh=_tpt.winH-(s?_tpt.winH*t/100:t)}else e.newh=n.MP*Math.max(o,r);if(e.newh+=(parseInt(e.onh??0)||0)+(parseInt(e.carousel?.pt)||0)+(parseInt(e.carousel?.pb)||0),void 0!==e.slideduration&&(e.newh=Math.max(e.newh,parseInt(e.slideduration)/3)),e.shdw&&_tpt.buildShadow(e.id,e),n.c.adjuster.style.height=e.newh+"px",n.c.module.style.height=e.newh+"px",n.c.content.style.height=e.newh+"px",n.states.heightPrepared=!0,n.dims??={},n.dims.moduleRect=n.c.module.getBoundingClientRect(),n.c.content.style.left="-"+n.dims.moduleRect.left+"px",!n.settings.size.fullWidth)return s&&requestAnimationFrame((()=>{i!==n.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)})),void _tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0);_tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0),requestAnimationFrame((function(){s&&requestAnimationFrame((()=>{i!==n.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)}))})),n.earlyResizerFunction||(n.earlyResizerFunction=function(){requestAnimationFrame((function(){_tpt.getWinDim(),_tpt.moduleDefaults(e.id,e),_tpt.updateSlideBg(t,!0)}))},window.addEventListener("resize",n.earlyResizerFunction))},_tpt.buildShadow=function(t,e){let s=SR7.M[t];null==s.c.shadow&&(s.c.shadow=document.createElement("sr7-module-shadow"),s.c.shadow.classList.add("sr7-shdw-"+e.shdw),s.c.content.appendChild(s.c.shadow))},_tpt.bgStyle=async(t,e,s,n,i)=>{const l=SR7.M[t];if((e=e??l.settings).fixed&&!l.c.module.classList.contains("sr7-top-fixed")&&(l.c.module.classList.add("sr7-top-fixed"),l.c.module.style.position="fixed",l.c.module.style.width="100%",l.c.module.style.top="0px",l.c.module.style.left="0px",l.c.module.style.pointerEvents="none",l.c.module.style.zIndex=5e3,l.c.content.style.pointerEvents="none"),null==l.c.bgcanvas){let t=document.createElement("sr7-module-bg"),o=!1;if("string"==typeof e?.bg?.color&&e?.bg?.color.includes("{"))if(_tpt.gradient&&_tpt.gsap)e.bg.color=_tpt.gradient.convert(e.bg.color);else try{let t=JSON.parse(e.bg.color);(t?.orig||t?.string)&&(e.bg.color=JSON.parse(e.bg.color))}catch(t){return}let r="string"==typeof e?.bg?.color?e?.bg?.color||"transparent":e?.bg?.color?.string??e?.bg?.color?.orig??e?.bg?.color?.color??"transparent";if(t.style["background"+(String(r).includes("grad")?"":"Color")]=r,("transparent"!==r||i)&&(o=!0),l.offsetPrepared&&(t.style.visibility="hidden"),e?.bg?.image?.src&&(t.style.backgroundImage=`url(${e?.bg?.image.src})`,t.style.backgroundSize=""==(e.bg.image?.size??"")?"cover":e.bg.image.size,t.style.backgroundPosition=e.bg.image.position,t.style.backgroundRepeat=""==e.bg.image.repeat||null==e.bg.image.repeat?"no-repeat":e.bg.image.repeat,o=!0),!o)return;l.c.bgcanvas=t,e.size.fullWidth?t.style.width=_tpt.winW-(s&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":n&&(t.style.width=l.c.module.offsetWidth+"px"),e.sbt?.use?l.c.content.appendChild(l.c.bgcanvas):l.c.module.appendChild(l.c.bgcanvas)}l.c.bgcanvas.style.height=void 0!==e.newh?e.newh+"px":("carousel"==e.type?l.dims.module.h:l.dims.content.h)+"px",l.c.bgcanvas.style.left=!s&&e.sbt?.use||l.c.bgcanvas.closest("SR7-CONTENT")?"0px":"-"+(l?.dims?.moduleRect?.left??0)+"px"},_tpt.updateSlideBg=function(t,e){const s=SR7.M[t];let n=s.settings;s?.c?.bgcanvas&&(n.size.fullWidth?s.c.bgcanvas.style.width=_tpt.winW-(e&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":preparing&&(s.c.bgcanvas.style.width=s.c.module.offsetWidth+"px"))},_tpt.moduleDefaults=(t,e)=>{let s=SR7.M[t];null!=s&&null!=s.c&&null!=s.c.module&&(s.dims??={},s.dims.moduleRect=s.c.module.getBoundingClientRect(),s.c.content.style.left="-"+s.dims.moduleRect.left+"px",s.c.content.style.width=_tpt.winW-_tpt.scrollBarW+"px","carousel"==e.type&&(s.c.module.style.overflow="visible"),_tpt.bgStyle(t,e,window.innerWidth==_tpt.winW))},_tpt.getOffset=t=>{var e=t.getBoundingClientRect(),s=window.pageXOffset||document.documentElement.scrollLeft,n=window.pageYOffset||document.documentElement.scrollTop;return{top:e.top+n,left:e.left+s}},_tpt.fillArray=function(t,e){let s,n;t=Array.isArray(t)?t:[t];let i=Array(e),l=t.length;for(n=0;n<t.length;n++)i[n+(e-l)]=t[n],null==s&&"#"!==t[n]&&(s=t[n]);for(let t=0;t<e;t++)void 0!==i[t]&&"#"!=i[t]||(i[t]=s),s=i[t];return i},_tpt.closestGE=function(t,e){let s=Number.MAX_VALUE,n=-1;for(let i=0;i<t.length;i++)t[i]-1>=e&&t[i]-1-e<s&&(s=t[i]-1-e,n=i);return++n}}();</script>
+		<style id="wp-custom-css">
+			.filteredOut.bi-portfolio-item-3 {
+    opacity: 0 !important;
+}
+		</style>
+		</head>
+
+<body class="wp-singular page-template page-template-invite-template page-template-invite-template-php page page-id-3018 wp-theme-haptic theme-haptic  woocommerce-no-js elementor-default elementor-kit-5 elementor-page elementor-page-3018">
+    <div class="cursor"></div>
+        <div id="hapticPreloader">
+            <div class="loader">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="margin: auto; background: rgb(241, 242, 243); display: block;" width="200px" height="200px" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid">
+                    <g transform="translate(0 -7.5)">
+                        <circle id="ball_1" cx="50" cy="41" r="10" fill="">
+                            <animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" keyTimes="0;1" values="0 50 50;360 50 50"></animateTransform>
+                            <animate attributeName="r" dur="1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" values="0;15;0" keySplines="0.2 0 0.8 1;0.2 0 0.8 1"></animate>
+                        </circle>
+                        <circle id="ball_2" cx="50" cy="41" r="10" fill="">
+                            <animateTransform attributeName="transform" type="rotate" dur="1s" repeatCount="indefinite" keyTimes="0;1" values="180 50 50;540 50 50"></animateTransform>
+                            <animate attributeName="r" dur="1s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" values="15;0;15" keySplines="0.2 0 0.8 1;0.2 0 0.8 1"></animate>
+                        </circle>
+                    </g>
+                </svg>
+            </div>
+        </div>
+
+    <div class="back-top-btn">
+        <i class="fal fa-angle-double-up"></i>
+    </div>
+
+<div id="page" class="site site_wrapper">
+
+											<div data-elementor-type="wp-post" data-elementor-id="3496" class="elementor elementor-3496" data-elementor-post-type="binsro_template">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-270dd79 elementor-section-full_width elementor-hidden-desktop elementor-hidden-tablet elementor-hidden-mobile elementor-section-height-default elementor-section-height-default" data-id="270dd79" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-16b8eb1" data-id="16b8eb1" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f1ac3a0 elementor-widget elementor-widget-binsro-header-3" data-id="f1ac3a0" data-element_type="widget" data-e-type="widget" data-widget_type="binsro-header-3.default">
+				<div class="elementor-widget-container">
+					    <header id="bi-header" class="bi-header-section haptic__common-h header-style-three noSticky">
+		<div class="container">
+			<div class="bi-header-content d-flex justify-content-between align-items-center" data-background="https://codexconquer.com/wp-content/uploads/2023/09/header-9-bg-shape-1.png">
+				<div class="brand-logo commonlogo">
+                    <a href="https://codexconquer.com/"><img src="https://codexconquer.com/wp-content/uploads/2023/07/IMG_0826.png" alt="" title=""></a>
+				</div>
+				<div class="bi-header-main-navigation">
+					<nav class="main-navigation clearfix ul-li">
+                        <ul id="main-nav" class="nav navbar-nav clearfix"><li id="menu-item-4118" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-4118"><a href="https://codexconquer.com/">Home</a></li>
+<li id="menu-item-4119" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4119"><a href="https://codexconquer.com/about/">About</a></li>
+<li id="menu-item-4120" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4120"><a href="https://codexconquer.com/services/">Service</a></li>
+<li id="menu-item-4121" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4121"><a href="https://codexconquer.com/portfolio-2/">Portfolio</a></li>
+<li id="menu-item-4122" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4122"><a href="https://codexconquer.com/contactus/">Contact</a></li>
+<li id="menu-item-4123" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-4123"><a href="https://codexconquer.com/blog-two/">Blog</a></li>
+</ul>					</nav>
+				</div>
+				<div class="bi-header-cta-btn-grp d-flex align-items-center">
+                                        					<div class="offcanves-btn navSidebar-button">
+						<button><i class="fal fa-bars"></i></button>
+					</div>
+                    				</div>
+			</div>
+			    <div class="mobile_menu position-relative">
+        <div class="mobile_menu_button open_mobile_menu">
+            <i class="fal fa-bars"></i>
+        </div>
+        <div class="mobile_menu_wrap">
+            <div class="mobile_menu_overlay open_mobile_menu"></div>
+            <div class="mobile_menu_content">
+                <div class="mobile_menu_close open_mobile_menu">
+                    <i class="fal fa-times"></i>
+                </div>
+                <div class="m-brand-logo">
+                                            <a href="https://codexconquer.com/" >
+                <img src="https://codexconquer.com/wp-content/themes/haptic/assets/img/logo.png" alt="Logo">
+            </a>
+                            </div>
+                                <div class="mobile-search-bar position-relative">
+                    <form action="https://codexconquer.com/">
+                        <input type="text" name="s" placeholder="Search Here" value="">
+                        <button><i class="fal fa-search"></i></button>
+                    </form>
+                </div>
+                                <nav class="mobile-main-navigation  clearfix ul-li">
+                    <ul id="m-main-nav" class="navbar-nav text-capitalize clearfix"><li id="menu-item-9457" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-9457"><a href="https://codexconquer.com/">Home</a></li>
+<li id="menu-item-9458" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9458"><a href="https://codexconquer.com/about/">About Us</a></li>
+<li id="menu-item-9492" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor dropdown menu-item-9492"><a href="#">pages</a>
+<ul class="dropdown-menu clearfix">
+	<li id="menu-item-9461" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor dropdown menu-item-9461"><a href="https://codexconquer.com/services/">Services</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-9477" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-3018 current_page_item menu-item-9477"><a href="https://codexconquer.com/web-development/" aria-current="page">Web Development</a></li>
+	</ul>
+</li>
+	<li id="menu-item-9480" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-9480"><a href="https://codexconquer.com/career/">Career</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-9484" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9484"><a href="https://codexconquer.com/graphic-designer/">Graphic Designer Careers</a></li>
+		<li id="menu-item-9476" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476"><a href="https://codexconquer.com/video-editor/">Video Editor Careers</a></li>
+		<li id="menu-item-9475" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475"><a href="https://codexconquer.com/ui-ux-designer/">UI/UX Designer Careers</a></li>
+		<li id="menu-item-9483" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9483"><a href="https://codexconquer.com/fullstack-developer/">Full Stack Developer Careers</a></li>
+		<li id="menu-item-9478" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478"><a href="https://codexconquer.com/wordpress-developer/">WordPress Developer Careers</a></li>
+	</ul>
+</li>
+	<li id="menu-item-9487" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9487"><a href="https://codexconquer.com/portfolio/">Portfolio</a></li>
+	<li id="menu-item-9489" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9489"><a href="https://codexconquer.com/team/">Team</a></li>
+	<li id="menu-item-9490" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9490"><a href="https://codexconquer.com/terms-conditions/">Terms &#038; Conditions</a></li>
+</ul>
+</li>
+<li id="menu-item-9460" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9460"><a href="https://codexconquer.com/contactus/">Contact Us</a></li>
+</ul>                </nav>
+                                <div class="bi-mobile-header-social text-center">
+                    						<a href="https://www.instagram.com/codexconquer/"> <i class="fab fa-instagram"></i></a>
+											<a href="https://www.facebook.com/share/1AZMKNj8KF/?mibextid=wwXIfr"> <i class="fab fa-facebook"></i></a>
+											<a href="https://www.linkedin.com/company/codexconquer/"> <i class="fab fa-linkedin"></i></a>
+											<a href="https://youtube.com/@codexquestmedia?si=ineexZe90bxod2pF"> <i class="fab fa-youtube"></i></a>
+					                </div>
+                            </div>
+        </div>
+        <!-- /Mobile-Menu -->
+    </div>
+		</div>
+	</header>
+    <!-- Sidebar sidebar Item -->
+<div class="xs-sidebar-group info-group">
+    <div class="xs-overlay xs-bg-black">
+        <div class="row loader-area">
+            <div class="col-3 preloader-wrap">
+                <div class="loader-bg"></div>
+            </div>
+            <div class="col-3 preloader-wrap">
+                <div class="loader-bg"></div>
+            </div>
+            <div class="col-3 preloader-wrap">
+                <div class="loader-bg"></div>
+            </div>
+            <div class="col-3 preloader-wrap">
+                <div class="loader-bg"></div>
+            </div>
+        </div>
+    </div>
+    <div class="xs-sidebar-widget">
+        <div class="sidebar-widget-container">
+            <div class="widget-heading">
+                <a href="#" class="close-side-widget text-uppercase">
+                    <i class="fal fa-times"></i> Close                </a>
+            </div>
+            <div class="sidebar-textwidget">
+
+                <!-- Sidebar Info Content -->
+                <div class="sidebar-info-contents headline pera-content">
+                    <div class="content-inner">
+                        <div class="sidebar-logo">
+                                                    <a href="https://codexconquer.com/" >
+                <img src="https://codexconquer.com/wp-content/themes/haptic/assets/img/logo.png" alt="Logo">
+            </a>
+                                    </div>
+                                                    <div class="sidebar-menu ul-li-block">
+                                <ul>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/about/#"><i class="fas fa-home"></i> About Us </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/service/#"><i class="fas fa-cogs"></i> Service </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/testimonial/#"><i class="far fa-comments"></i> Testimonial </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/team/#"><i class="fas fa-users-cog"></i> Our Team </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/portfolio/#"><i class="fas fa-briefcase"></i> Portfolio </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/blog/#"><i class="fas fa-blog"></i> Blog </a></li>
+                                                                            <li><a href="https://themexriver.com/wp/haptic-wp/contact/#"><i class="far fa-envelope"></i> Contact </a></li>
+                                                                    </ul>
+                            </div>
+                                                <div class="sidebar-more-menu text-uppercase d-flex ul-li">
+                                                            <span>More:</span>
+                            
+                                                        <ul>
+                                                                <li><a href="#">Job Apply</a></li>
+                                                                <li><a href="#">Job Apply</a></li>
+                                                                <li><a href="#">Privacy Policy</a></li>
+                                                            </ul>
+                                                    </div>
+                        <div class="sidebar-social ul-li-block">
+                                                            <span>Social:</span>
+                                                                                    <ul>
+                                                                    <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                                                                    <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                                                                    <li><a href="#"><i class="fab fa-dribbble"></i> Dribble</a></li>
+                                                            </ul>
+                                                    </div>
+                        <div class="sidebar-copyright text-center">
+                            © Copyright 2023. All Rights Reserved.                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- sidebar cart start -->
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-04c0aed elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="04c0aed" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-632f893" data-id="632f893" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-57d745b elementor-widget elementor-widget-binsro-header-8" data-id="57d745b" data-element_type="widget" data-e-type="widget" data-widget_type="binsro-header-8.default">
+				<div class="elementor-widget-container">
+					    <header id="hpt-header-8" class="hpt-header-8-area haptic__common-h header_8_sticky header-8-transparent noSticky">
+        <div class="container h8-container">
+
+            <!-- header-content -->
+            <div class="hpt-header-8-content d-flex align-items-center justify-content-between">
+
+                <!-- logo -->
+                <div class="brand-logo commonlogo ">
+                    <a  href="https://codexconquer.com/">
+						<img class="default-logo" src="https://codexconquer.com/wp-content/uploads/2023/07/IMG_0826.png" alt="" title="">
+
+											</a>
+                </div>
+
+                <!-- menu -->
+                <div class="hpt-header-8-main-navigation d-lg-block d-none">
+                    <nav class="main-navigation clearfix ul-li">
+                        <ul id="main-nav" class="nav navbar-nav clearfix"><li id="menu-item-9472" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-9472"><a href="https://codexconquer.com/">Home</a></li>
+<li id="menu-item-902" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-902"><a href="https://codexconquer.com/about/">About Us</a></li>
+<li id="menu-item-903" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-903"><a href="https://codexconquer.com/blog-2/">Blog</a>
+<ul class="dropdown-menu clearfix">
+	<li id="menu-item-2190" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2190"><a href="https://codexconquer.com/blog-2/">Blog &#8211; 01 (Default)</a></li>
+	<li id="menu-item-2191" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-2191"><a href="https://codexconquer.com/10-ways-to-achieve-your-business-goal/">Blog Details</a></li>
+</ul>
+</li>
+<li id="menu-item-911" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor dropdown menu-item-911"><a href="#">Pages</a>
+<ul class="dropdown-menu clearfix">
+	<li id="menu-item-2198" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor dropdown menu-item-2198"><a href="https://codexconquer.com/services/">Services</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-9466" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-3018 current_page_item menu-item-9466"><a href="https://codexconquer.com/web-development/" aria-current="page">Web Development</a></li>
+	</ul>
+</li>
+	<li id="menu-item-2526" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-2526"><a href="https://codexconquer.com/team/">Team</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-2527" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2527"><a href="https://codexconquer.com/team/">Team</a></li>
+	</ul>
+</li>
+	<li id="menu-item-2195" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-2195"><a href="https://codexconquer.com/portfolio/">Portfolio</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-2204" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2204"><a href="https://codexconquer.com/portfolio/">Portfolio</a></li>
+	</ul>
+</li>
+	<li id="menu-item-2193" class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-2193"><a href="https://codexconquer.com/career/">Career</a>
+	<ul class="dropdown-menu clearfix">
+		<li id="menu-item-2194" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2194"><a href="https://codexconquer.com/graphic-designer/">Graphic Designer Careers</a></li>
+		<li id="menu-item-5934" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5934"><a href="https://codexconquer.com/video-editor/">Video Editor Careers</a></li>
+		<li id="menu-item-5933" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5933"><a href="https://codexconquer.com/ui-ux-designer/">UI/UX Designer Careers</a></li>
+		<li id="menu-item-5932" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5932"><a href="https://codexconquer.com/fullstack-developer/">Full Stack Developer Careers</a></li>
+		<li id="menu-item-5931" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5931"><a href="https://codexconquer.com/wordpress-developer/">WordPress Developer Careers</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-3868" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3868"><a href="https://codexconquer.com/contactus/">Contact Us</a></li>
+</ul>                    </nav>
+                </div>
+
+                <!-- action-btn -->
+                <div class="hpt-header-8-action d-flex align-items-center">
+                                        <a href="https://themexriver.com/wp/haptic-wp/contact/" class="h8-btn-1">request a quote                          <i class="far fa-long-arrow-right"></i>
+                    </a>
+                    
+                    <!-- mobile-menu-open-btn -->
+                    <div class="mobile_menu_button open_mobile_menu d-lg-none d-inline-block">
+                        <i class="fal fa-bars"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- mobile-menu -->
+                <div class="mobile_menu position-relative">
+        <div class="mobile_menu_button open_mobile_menu">
+            <i class="fal fa-bars"></i>
+        </div>
+        <div class="mobile_menu_wrap">
+            <div class="mobile_menu_overlay open_mobile_menu"></div>
+            <div class="mobile_menu_content">
+                <div class="mobile_menu_close open_mobile_menu">
+                    <i class="fal fa-times"></i>
+                </div>
+                <div class="m-brand-logo">
+                                            <a href="https://codexconquer.com/" >
+                <img src="https://codexconquer.com/wp-content/themes/haptic/assets/img/logo.png" alt="Logo">
+            </a>
+                            </div>
+                                <div class="mobile-search-bar position-relative">
+                    <form action="https://codexconquer.com/">
+                        <input type="text" name="s" placeholder="Search Here" value="">
+                        <button><i class="fal fa-search"></i></button>
+                    </form>
+                </div>
+                                <nav class="mobile-main-navigation  clearfix ul-li">
+                    <ul id="m-main-nav" class="navbar-nav text-capitalize clearfix"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-9457"><a href="https://codexconquer.com/">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9458"><a href="https://codexconquer.com/about/">About Us</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor dropdown menu-item-9492"><a href="#">pages</a>
+<ul class="dropdown-menu clearfix">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor dropdown menu-item-9461"><a href="https://codexconquer.com/services/">Services</a>
+	<ul class="dropdown-menu clearfix">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-3018 current_page_item menu-item-9477"><a href="https://codexconquer.com/web-development/" aria-current="page">Web Development</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page dropdown menu-item-9480"><a href="https://codexconquer.com/career/">Career</a>
+	<ul class="dropdown-menu clearfix">
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9484"><a href="https://codexconquer.com/graphic-designer/">Graphic Designer Careers</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9476"><a href="https://codexconquer.com/video-editor/">Video Editor Careers</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9475"><a href="https://codexconquer.com/ui-ux-designer/">UI/UX Designer Careers</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9483"><a href="https://codexconquer.com/fullstack-developer/">Full Stack Developer Careers</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9478"><a href="https://codexconquer.com/wordpress-developer/">WordPress Developer Careers</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9487"><a href="https://codexconquer.com/portfolio/">Portfolio</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9489"><a href="https://codexconquer.com/team/">Team</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9490"><a href="https://codexconquer.com/terms-conditions/">Terms &#038; Conditions</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-9460"><a href="https://codexconquer.com/contactus/">Contact Us</a></li>
+</ul>                </nav>
+                                <div class="bi-mobile-header-social text-center">
+                    						<a href="https://www.instagram.com/codexconquer/"> <i class="fab fa-instagram"></i></a>
+											<a href="https://www.facebook.com/share/1AZMKNj8KF/?mibextid=wwXIfr"> <i class="fab fa-facebook"></i></a>
+											<a href="https://www.linkedin.com/company/codexconquer/"> <i class="fab fa-linkedin"></i></a>
+											<a href="https://youtube.com/@codexquestmedia?si=ineexZe90bxod2pF"> <i class="fab fa-youtube"></i></a>
+					                </div>
+                            </div>
+        </div>
+        <!-- /Mobile-Menu -->
+    </div>
+
+        </div>
+    </header>
+	    <div class="search-body">
+        <div class="search-form">
+            <form action="https://codexconquer.com/" class="search-form-area">
+                <input class="search-input" type="search" name="s" placeholder="Search Here" value="">
+                <button type="submit" class="search-btn1">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+            <div class="outer-close text-center search-btn">
+                <i class="far fa-times"></i>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+						
+<div class="clearfix"></div>
+
+<div id="elementor_page_builder">
+					<div data-elementor-type="wp-page" data-elementor-id="3018" class="elementor elementor-3018" data-elementor-post-type="page">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-6015408 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="6015408" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1f63105" data-id="1f63105" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-e553d04 elementor-widget elementor-widget-bin-hero-banner-tw" data-id="e553d04" data-element_type="widget" data-e-type="widget" data-widget_type="bin-hero-banner-tw.default">
+				<div class="elementor-widget-container">
+					    <section id="hap-banner" class="hap-banner-section position-relative" data-background="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/banner-bg-scaled.jpg">
+        <div class="container">
+            <div class="hap-banner-content position-relative">
+                <div class="hap-banner-text">
+                    <div class="hap-section-title dark-bg-title bins-text hap-headline pera-content">
+                                                    <div class="sub-title text-uppercase wow fadeInRight"  data-wow-delay="300ms" data-wow-duration="1000ms">
+                                Collaboration With Chat                             </div>
+                        
+						<h2 class="text-capitalize headline-title">Build a Stunning Website That Grows Your Business</h2>                                                    <p>Get a fast-loading, SEO optimized,and mobile responsive website designed to convert visitors into customers.
+
+Our professional website development services are tailored for startups, entrepreneurs, and businesses of all sizes.</p>
+                                                                            <div class="hap-btn text-uppercase wow fadeInRight"  data-wow-delay="500ms" data-wow-duration="1000ms">
+                                <a href="https://codexconquer.com/contactus/">Contact us <i class="far fa-arrow-right"></i></a>
+                            </div>
+                                            </div>
+                </div>
+                <div class="hap-banner-image position-absolute d-flex">
+                    <span class="hap-banner-shape4 position-absolute wow zoomIn"  data-wow-delay="500ms" data-wow-duration="1500ms"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bs4.png" alt=""></span>
+                    <div class="hap-banner-img1 position-relative">
+
+                        <div class="hap-banner-img hap-img-animation">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bn-img2.jpg" alt="">
+                        </div>
+                                                    <span class="hap-banner-shape1 position-absolute wow fadeInLeft"  data-wow-delay="700ms" data-wow-duration="1200ms" ><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bs1.png" alt="" data-parallax='{"x" : 50}'></span>
+                        
+                                                    <span class="hap-banner-shape2 position-absolute wow fadeInUp"  data-wow-delay="800ms" data-wow-duration="1200ms"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bs2.png" alt="" data-parallax='{"x" : -50}'></span>
+                        
+                                                    <span class="hap-banner-shape3 position-absolute wow fadeInDown"  data-wow-delay="900ms" data-wow-duration="1200ms"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bs3.png" alt="" data-parallax='{"y" : -50}'></span>
+                        
+                    </div>
+                    <div class="hap-banner-img2 hap-img-animation">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/bn-img1.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-2ad4b58 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2ad4b58" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-b34f0fc" data-id="b34f0fc" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-56bd868 elementor-widget elementor-widget-bin-sponsor-three" data-id="56bd868" data-element_type="widget" data-e-type="widget" data-widget_type="bin-sponsor-three.default">
+				<div class="elementor-widget-container">
+						<div class="hap-sponsor-content position-relative">
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="hap-section-title hap-headline pera-content">
+                                            <div class="sub-title text-uppercase wow fadeInRight"  data-wow-delay="300ms" data-wow-duration="1000ms">
+                            Collaboration                        </div>
+                                        <h2 class="text-capitalize headline-title">Better Design For you</h2>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <div class="hap-sponsor-logo-area d-flex flex-wrap">
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp1.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp2.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp3.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp4.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp5.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp6.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp7.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp8.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp9.png" alt="">
+                    </div>
+                                        <div class="sponsor-logo">
+                        <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sp10.png" alt="">
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-76afe57 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="76afe57" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-377924f" data-id="377924f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-893c7ea elementor-widget elementor-widget-bin-about-ctn" data-id="893c7ea" data-element_type="widget" data-e-type="widget" data-widget_type="bin-about-ctn.default">
+				<div class="elementor-widget-container">
+					    <section id="hap-about" class="hap-about-section">
+		<div class="container">
+    <div class="hap-about-content position-relative">
+        <div class="hap-about-img-area position-absolute wow slideInLeft" data-wow-delay="50ms" data-wow-duration="2000ms">
+                            <span class="about-shape1 position-absolute"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sh1.png" alt="" data-parallax='{"x" : -50}'></span>
+                                        <span class="about-shape2 position-absolute"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sh2.png" alt="" data-parallax='{"x" : 50}'></span>
+                        <div class="about-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ab1.png" alt="">
+            </div>
+            <div class="about-exp hap-headline position-absolute">
+                <h3><strong class="counter">5</strong>+</h3>
+                <span>Years Experienced Experts</span>
+            </div>
+        </div>
+        <div class="hap-about-text-wrapper d-flex justify-content-end">
+            <div class="hap-about-text-area">
+                <div class="hap-section-title bins-text hap-headline text-uppercase pera-content">
+                                        <h2 class="headline-title">Creative problem solving innovations</h2>
+                                        <p>We solve complex web challenges through creative thinking and innovative development approaches, delivering efficient, scalable, and user-focused digital solutions.</p>
+                                    </div>
+                <div class="hap-about-feature-area d-flex justify-content-between flex-wrap position-relative">
+                                        <div class="hap-about-feature-item d-flex align-items-center wow fadeInUp"  data-wow-delay="200ms" data-wow-duration="1000ms" >
+                        <div class="feature-icon">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic1.png" alt="">
+                        </div>
+                        <div class="feature-text hap-headline">
+                            <h3><a href="">Smart Technical Solutions</a></h3>
+                        </div>
+                    </div>
+                                        <div class="hap-about-feature-item d-flex align-items-center wow fadeInUp"  data-wow-delay="300ms" data-wow-duration="1000ms" >
+                        <div class="feature-icon">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic2.png" alt="">
+                        </div>
+                        <div class="feature-text hap-headline">
+                            <h3><a href="">Innovative Feature Implementation</a></h3>
+                        </div>
+                    </div>
+                                        <div class="hap-about-feature-item d-flex align-items-center wow fadeInUp"  data-wow-delay="400ms" data-wow-duration="1000ms" >
+                        <div class="feature-icon">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic3.png" alt="">
+                        </div>
+                        <div class="feature-text hap-headline">
+                            <h3><a href="">Efficient Code Execution</a></h3>
+                        </div>
+                    </div>
+                                        <div class="hap-about-feature-item d-flex align-items-center wow fadeInUp"  data-wow-delay="500ms" data-wow-duration="1000ms" >
+                        <div class="feature-icon">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic4.png" alt="">
+                        </div>
+                        <div class="feature-text hap-headline">
+                            <h3><a href="">Problem-First Approach</a></h3>
+                        </div>
+                    </div>
+                                    </div>
+                                    <div class="hap-btn text-uppercase wow flipInX"  data-wow-delay="500ms" data-wow-duration="1000ms">
+                        <a href="https://codexconquer.com/contactus/">Request a Demo <i class="far fa-arrow-right"></i></a>
+                    </div>
+                            </div>
+        </div>
+    </div>
+    </div>
+    </section>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-c66379b elementor-section-full_width hap-service-section elementor-section-height-default elementor-section-height-default" data-id="c66379b" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-c0a58d7" data-id="c0a58d7" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-30a88f1 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="30a88f1" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-f839923" data-id="f839923" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-46a1f50 elementor-widget elementor-widget-bin-section-title" data-id="46a1f50" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-center">
+									<div class="sub-title text-uppercase wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1000ms">
+						services					</div>
+								<h2 class="headline-title">Custom Website Design &amp; Development Services</h2>
+									<p>We offer end-to-end website development services for businesses, from concept to launch and beyond.</p>
+							</div>
+							</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-dfb0c0a elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="dfb0c0a" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-f063d3f" data-id="f063d3f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f297900 elementor-widget elementor-widget-bin-service-list-3" data-id="f297900" data-element_type="widget" data-e-type="widget" data-widget_type="bin-service-list-3.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-service-content">
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="fas fa-paint-brush"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://themexriver.com/wp/haptic-wp/service/single-service/"> Custom Design &amp; Branding</a></h3>
+                    <span class="text-uppercase"> Unique, on-brand designs that   reflect your business identity.</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">Creative</a>
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://themexriver.com/wp/haptic-wp/service/single-service/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2025/12/ui.avif"></div>
+                    </div>
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="fas fa-mobile-alt"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://codexconquer.com/app-development/"> Mobile-First &amp; Responsive</a></h3>
+                    <span class="text-uppercase">Flawless experience on all devices with our responsive website design.</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://codexconquer.com/app-development/">Creative</a>
+                                            <a href="https://codexconquer.com/app-development/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://codexconquer.com/app-development/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2023/09/project-9-img-5.png"></div>
+                    </div>
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="fas fa-search"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://themexriver.com/wp/haptic-wp/service/single-service/"> SEO Optimization</a></h3>
+                    <span class="text-uppercase">Built with best practices to rank higher on search engines from day one.
+</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">Creative</a>
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://themexriver.com/wp/haptic-wp/service/single-service/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2023/09/service-2-img-4.jpg"></div>
+                    </div>
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="flaticon flaticon-speedometer"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://themexriver.com/wp/haptic-wp/service/single-service/"> Fast Page Load Speed</a></h3>
+                    <span class="text-uppercase">Optimized for performance to reduce bounce rates and improve user experience.</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">Creative</a>
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://themexriver.com/wp/haptic-wp/service/single-service/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2023/09/service-2-img-1.png"></div>
+                    </div>
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="fas fa-shopping-cart"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://themexriver.com/wp/haptic-wp/service/single-service/"> E-commerce Functionality</a></h3>
+                    <span class="text-uppercase">Full online store setup with secure payment gateways.</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">Creative</a>
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://themexriver.com/wp/haptic-wp/service/single-service/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2026/01/Top-Benefits-of-ECommerce-for-Retailers-_-ECommerce-in-retail-1.png"></div>
+                    </div>
+                <div class="hap-service-item hap-img-animation position-relative d-flex justify-content-between">
+            <div class="hap-service-title-icon d-flex align-items-center">
+                <div class="service-icon">
+                    <i aria-hidden="true" class="fas fa-tools"></i>                </div>
+                <div class="service-title hap-headline">
+                    <h3><a  href="https://themexriver.com/wp/haptic-wp/service/single-service/"> Maintenance &amp; Support</a></h3>
+                    <span class="text-uppercase">Ongoing updates, security patches, and dedicated support.</span>
+                </div>
+            </div>
+            <div class="hap-service-category-arrow d-flex align-items-center">
+                <div class="service-category text-uppercase">
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">Creative</a>
+                                            <a href="https://themexriver.com/wp/haptic-wp/service/single-service/">accessiblilty</a>
+                                    </div>
+                                <div class="service-arrow">
+                    <a href="https://themexriver.com/wp/haptic-wp/service/single-service/"><i class="fas fa-long-arrow-right"></i></a>
+                </div>
+                            </div>
+                        <div class="service-hover d-none d-md-block"
+            data-background="https://codexconquer.com/wp-content/uploads/2026/01/tools-vector-icon-scaled.jpg"></div>
+                    </div>
+            </div>
+    				</div>
+				</div>
+				<div class="elementor-element elementor-element-19a6aac elementor-widget elementor-widget-bin-service-box" data-id="19a6aac" data-element_type="widget" data-e-type="widget" data-widget_type="bin-service-box.default">
+				<div class="elementor-widget-container">
+						<div class="hap-service-scroll-text-area hap-headline">
+        <div class="hap-section-title hap-headline dark-bg-title text-center pera-content">
+            <div class="sub-title text-uppercase">
+                More than 100+ clients trusted us worldwide            </div>
+        </div>
+        <h2 class="text-uppercase">
+			innovated            <span class="text_scroller_1 scroller_item_1 ul-li">
+                <ul>
+					                    <li>Creative</li>
+					                    <li>SEO</li>
+					                    <li>HTML</li>
+					                    <li>Development</li>
+					                </ul>
+            </span>
+            on-side        </h2>
+        <h2 class="text-uppercase">
+		Search Engine <span class="strock_txt"> Experts</span>
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/sr1.png" alt="">
+        </h2>
+        <h2 class="text-uppercase">
+            <span class="text_scroller_2 scroller_item_1 ul-li" data-background="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/scroll-bg.png">
+				<ul>
+					                    <li>Creative</li>
+					                    <li>SEO</li>
+					                    <li>HTML</li>
+					                    <li>Development</li>
+					                </ul>
+            </span>
+            Social Marketing        </h2>
+        <h2 class="text-uppercase">
+            <span class="strock_txt">since 2023</span>
+            <span class="text_scroller_3 scroller_item_1 ul-li">
+                <ul>
+					                    <li>Creative</li>
+					                    <li>SEO</li>
+					                    <li>HTML</li>
+					                    <li>Development</li>
+					                    <li>Email Marketing</li>
+					                </ul>
+            </span>
+        </h2>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-6e028ef elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6e028ef" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-3e11671" data-id="3e11671" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d51ba71 elementor-widget elementor-widget-bin-section-title" data-id="d51ba71" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;none&quot;}" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-center">
+									<div class="sub-title text-uppercase wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1000ms">
+						BEST PRICING PLAN					</div>
+								<h2 class="headline-title">Transparent &amp; Affordable Web Development Packages</h2>
+									<p>Simple, tiered pricing to suit your needs, Custom quotes available for complex projects.</p>
+							</div>
+							</div>
+				</div>
+				<div class="elementor-element elementor-element-0214470 elementor-widget elementor-widget-bin-pricing-table-3-id" data-id="0214470" data-element_type="widget" data-e-type="widget" data-widget_type="bin-pricing-table-3-id.default">
+				<div class="elementor-widget-container">
+						<div class="hap-pricing-content">
+        <div class="hap-pricing-tab-btn ul-li text-center">
+            <ul class="nav nav-tabs" id="hap_price_tab" role="tablist">
+                	                    <li class="nav-item" role="presentation">
+	                        <div class="nav-link active" id="price_tab_1e700612" data-bs-toggle="tab" data-bs-target="#price_1_1e700612" type="button" role="tab"  aria-selected="false">
+	                            <div class="hap-price-btn-text position-relative">
+	                                Starter Package	                            </div>
+	                        </div>
+	                    </li>
+	                	                    <li class="nav-item" role="presentation">
+	                        <div class="nav-link " id="price_tab_1bc84665" data-bs-toggle="tab" data-bs-target="#price_1_1bc84665" type="button" role="tab"  aria-selected="false">
+	                            <div class="hap-price-btn-text position-relative">
+	                                Professional Package	                            </div>
+	                        </div>
+	                    </li>
+	                	                    <li class="nav-item" role="presentation">
+	                        <div class="nav-link " id="price_tab_130b8ad0" data-bs-toggle="tab" data-bs-target="#price_1_130b8ad0" type="button" role="tab"  aria-selected="false">
+	                            <div class="hap-price-btn-text position-relative">
+	                                Premium Package	                            </div>
+	                        </div>
+	                    </li>
+	                            </ul>
+        </div>
+        <div class="hap-pricing-tab-content">
+            <div class="tab-content" id="hap_price_tab">
+            	                <div class="tab-pane animated fadeInUp show active" id="price_1_1e700612" role="tabpanel" aria-labelledby="price_tab_1e700612">
+	                    <div class="row">
+	                        <div class="col-lg-7">
+	                            <div class="hap-pricing-tab-img-price position-relative">
+	                                <div class="price-img position-relative">
+	                                    <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/price1.png" alt="">
+	                                </div>
+	                                <div class="plan-price-title d-flex position-absolute align-items-center">
+	                                    <div class="plan-price  d-flex justify-content-center align-items-center flex-wrap text-center hap-headline">
+	                                        <div class="price-text">
+	                                            <h4>9,999/-</h4>
+	                                            <span>ONE TIME</span>
+	                                        </div>
+	                                    </div>
+	                                    <div class="price-plan-title hap-headline">
+	                                        <h3>WordPress Website</h3>
+	                                        <span></span>
+	                                    </div>
+	                                </div>
+	                            </div>
+	                        </div>
+	                        <div class="col-lg-5">
+	                            <div class="hap-pricing-list-area ul-li-block" data-background="">
+	                                <ul>
+	                                    	                                    <li> Up to 10 Custom Pages</li>
+	                                    	                                    <li> Responsive Design</li>
+	                                    	                                    <li> SEO Setup</li>
+	                                    	                                    <li>Engaging Content &amp; Google Analytics</li>
+	                                    	                                    <li> E-commerce</li>
+	                                                                    </ul>
+                                                                <div class="hap-btn text-uppercase">
+                                    <a href="https://codexconquer.com/contactus/">Get Started <i class="far fa-arrow-right"></i></a>
+                                </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+                	                <div class="tab-pane animated fadeInUp " id="price_1_1bc84665" role="tabpanel" aria-labelledby="price_tab_1bc84665">
+	                    <div class="row">
+	                        <div class="col-lg-7">
+	                            <div class="hap-pricing-tab-img-price position-relative">
+	                                <div class="price-img position-relative">
+	                                    <img decoding="async" src="https://codexconquer.com/wp-content/uploads/2023/08/price1-1-compress.png" alt="">
+	                                </div>
+	                                <div class="plan-price-title d-flex position-absolute align-items-center">
+	                                    <div class="plan-price  d-flex justify-content-center align-items-center flex-wrap text-center hap-headline">
+	                                        <div class="price-text">
+	                                            <h4>14,999/-</h4>
+	                                            <span>ONE TIME</span>
+	                                        </div>
+	                                    </div>
+	                                    <div class="price-plan-title hap-headline">
+	                                        <h3>Coding Design &amp; Development</h3>
+	                                        <span></span>
+	                                    </div>
+	                                </div>
+	                            </div>
+	                        </div>
+	                        <div class="col-lg-5">
+	                            <div class="hap-pricing-list-area ul-li-block" data-background="">
+	                                <ul>
+	                                    	                                    <li> Up to 15 Pages</li>
+	                                    	                                    <li> CMS (WordPress) Integration</li>
+	                                    	                                    <li> Advanced SEO &amp; Analytics</li>
+	                                    	                                    <li> E-commerce Ready </li>
+	                                    	                                    <li> 6 Months Support</li>
+	                                                                    </ul>
+                                                                <div class="hap-btn text-uppercase">
+                                    <a href="https://codexconquer.com/contactus/">Get Started <i class="far fa-arrow-right"></i></a>
+                                </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+                	                <div class="tab-pane animated fadeInUp " id="price_1_130b8ad0" role="tabpanel" aria-labelledby="price_tab_130b8ad0">
+	                    <div class="row">
+	                        <div class="col-lg-7">
+	                            <div class="hap-pricing-tab-img-price position-relative">
+	                                <div class="price-img position-relative">
+	                                    <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/price1.png" alt="">
+	                                </div>
+	                                <div class="plan-price-title d-flex position-absolute align-items-center">
+	                                    <div class="plan-price  d-flex justify-content-center align-items-center flex-wrap text-center hap-headline">
+	                                        <div class="price-text">
+	                                            <h4>Custom Prices*</h4>
+	                                            <span></span>
+	                                        </div>
+	                                    </div>
+	                                    <div class="price-plan-title hap-headline">
+	                                        <h3></h3>
+	                                        <span></span>
+	                                    </div>
+	                                </div>
+	                            </div>
+	                        </div>
+	                        <div class="col-lg-5">
+	                            <div class="hap-pricing-list-area ul-li-block" data-background="">
+	                                <ul>
+	                                    	                                    <li>Unlimited Pages &amp; Features</li>
+	                                    	                                    <li> Full E-commerce Solution</li>
+	                                    	                                    <li> Custom API Integrations</li>
+	                                    	                                    <li> Dedicated Account Manager</li>
+	                                    	                                    <li> Priority 24/7 Support</li>
+	                                                                    </ul>
+                                                                <div class="hap-btn text-uppercase">
+                                    <a href="https://codexconquer.com/contactus/">Get a Custom Quote <i class="far fa-arrow-right"></i></a>
+                                </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-9622732 elementor-section-full_width hap-skill-faq-section elementor-section-height-default elementor-section-height-default" data-id="9622732" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-db2212d" data-id="db2212d" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-ce480a6 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ce480a6" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-d9d10c5" data-id="d9d10c5" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-c121aac elementor-widget elementor-widget-bin-section-title" data-id="c121aac" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-center">
+									<div class="sub-title text-uppercase wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1000ms">
+						why choose us					</div>
+								<h2 class="headline-title">Our Full-Stack Website Development Process</h2>
+									<p>We follow a structured website development lifecycle to ensure your project's success.</p>
+							</div>
+							</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-9a32dce elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="9a32dce" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-603ad2a" data-id="603ad2a" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-ee455d0 elementor-widget elementor-widget-bin-content-skill-item" data-id="ee455d0" data-element_type="widget" data-e-type="widget" data-widget_type="bin-content-skill-item.default">
+				<div class="elementor-widget-container">
+					
+	<div class="hap-skill-progress-area">
+                <div class="hap-skill-progress-item d-flex align-items-center justify-content-between wow fadeInUp"  data-wow-delay="400ms" data-wow-duration="1000ms">
+            <div class="skill-icon-text  d-flex align-items-center">
+                <div class="skill-icon d-flex justify-content-center align-items-center">
+                    <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic5.png" alt="">
+                </div>
+                <div class="skill-text hap-headline pera-content">
+                    <h3>Discovery &amp; Planning</h3>
+                    <p>We analyze your goals, audience, and competitors to create a solid project blueprint.</p>
+					                    <div class="skill-set-percent headline">
+                        <div class="progress">
+                            <div class="progress-bar" data-percent="92"></div>
+                        </div>
+                    </div>
+					                </div>
+            </div>
+                        <div class="skill-arrow">
+                <a href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/arrow.png" alt=""></a>
+            </div>
+                    </div>
+                <div class="hap-skill-progress-item d-flex align-items-center justify-content-between wow fadeInUp"  data-wow-delay="400ms" data-wow-duration="1000ms">
+            <div class="skill-icon-text  d-flex align-items-center">
+                <div class="skill-icon d-flex justify-content-center align-items-center">
+                    <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic6.png" alt="">
+                </div>
+                <div class="skill-text hap-headline pera-content">
+                    <h3>Development</h3>
+                    <p>Our full-stack developers code your site using modern technologies like React, Node.js, and PHP.</p>
+					                    <div class="skill-set-percent headline">
+                        <div class="progress">
+                            <div class="progress-bar" data-percent="60"></div>
+                        </div>
+                    </div>
+					                </div>
+            </div>
+                        <div class="skill-arrow">
+                <a href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/arrow.png" alt=""></a>
+            </div>
+                    </div>
+                <div class="hap-skill-progress-item d-flex align-items-center justify-content-between wow fadeInUp"  data-wow-delay="400ms" data-wow-duration="1000ms">
+            <div class="skill-icon-text  d-flex align-items-center">
+                <div class="skill-icon d-flex justify-content-center align-items-center">
+                    <img decoding="async" src="https://codexconquer.com/wp-content/uploads/2023/08/ic7-compress.png" alt="">
+                </div>
+                <div class="skill-text hap-headline pera-content">
+                    <h3>Design Phase</h3>
+                    <p>Our UI/UX experts create wireframes and mockups for your approval.</p>
+					                    <div class="skill-set-percent headline">
+                        <div class="progress">
+                            <div class="progress-bar" data-percent="80"></div>
+                        </div>
+                    </div>
+					                </div>
+            </div>
+                        <div class="skill-arrow">
+                <a href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/"><img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/arrow.png" alt=""></a>
+            </div>
+                    </div>
+            </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-7d042b0" data-id="7d042b0" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-5f2ff9e hap-img-animation elementor-widget elementor-widget-image" data-id="5f2ff9e" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img fetchpriority="high" decoding="async" width="581" height="690" src="https://codexconquer.com/wp-content/uploads/2023/09/hero-8-img-1.png" class="attachment-full size-full wp-image-4845" alt="" srcset="https://codexconquer.com/wp-content/uploads/2023/09/hero-8-img-1.png 581w, https://codexconquer.com/wp-content/uploads/2023/09/hero-8-img-1-253x300.png 253w" sizes="(max-width: 581px) 100vw, 581px" />															</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-97a6251 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="97a6251" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-2a10fec" data-id="2a10fec" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f26f3b8 hap-img-animation elementor-widget-mobile__width-initial elementor-widget elementor-widget-image" data-id="f26f3b8" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img decoding="async" width="642" height="854" src="https://codexconquer.com/wp-content/uploads/2023/09/choose-2-img-1.png" class="attachment-full size-full wp-image-4748" alt="" srcset="https://codexconquer.com/wp-content/uploads/2023/09/choose-2-img-1.png 642w, https://codexconquer.com/wp-content/uploads/2023/09/choose-2-img-1-600x798.png 600w, https://codexconquer.com/wp-content/uploads/2023/09/choose-2-img-1-226x300.png 226w" sizes="(max-width: 642px) 100vw, 642px" />															</div>
+				<div class="elementor-element elementor-element-c3df6ea elementor-absolute hap-img-animation elementor-widget-mobile__width-initial elementor-widget elementor-widget-image" data-id="c3df6ea" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_position&quot;:&quot;absolute&quot;}" data-widget_type="image.default">
+															<img decoding="async" width="220" height="308" src="https://codexconquer.com/wp-content/uploads/2023/09/hero-8-bg-img-2.png" class="attachment-full size-full wp-image-4847" alt="" srcset="https://codexconquer.com/wp-content/uploads/2023/09/hero-8-bg-img-2.png 220w, https://codexconquer.com/wp-content/uploads/2023/09/hero-8-bg-img-2-214x300.png 214w" sizes="(max-width: 220px) 100vw, 220px" />															</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-inner-column elementor-element elementor-element-5344e8f" data-id="5344e8f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-b2246b5 elementor-widget elementor-widget-bin-section-title" data-id="b2246b5" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-left">
+									<div class="sub-title text-uppercase wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1000ms">
+						OVER 100+ CLIENTS					</div>
+								<h2 class="headline-title">We believe that our Works can  do to a better world.</h2>
+							</div>
+							</div>
+				</div>
+				<div class="elementor-element elementor-element-20f7643 elementor-widget elementor-widget-bi-accordion-two" data-id="20f7643" data-element_type="widget" data-e-type="widget" data-widget_type="bi-accordion-two.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-faq-accordion-area">
+        <div class="bi-faq-content">
+            <div class="accordion" id="accordionExample_31">
+
+                                <div class="accordion-item wow fadeInUp"  data-wow-delay="200ms" data-wow-duration="1000ms" >
+                    <h2 class="accordion-header" id="heading10785983b">
+                        <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#collapse10785983b" aria-expanded="true" aria-controls="collapse10785983b">
+                            <span>Content &amp; SEO</span>
+                        </button>
+                    </h2>
+                    <div id="collapse10785983b" class="accordion-collapse collapse show" aria-labelledby="heading10785983b" data-bs-parent="#accordionExample_31">
+                        <div class="accordion-body ">
+                            <div class="bi-faq-text">
+                                <p>We integrate your SEO-ready content and optimize all images and CTAs.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="accordion-item wow fadeInUp"  data-wow-delay="200ms" data-wow-duration="1000ms" >
+                    <h2 class="accordion-header" id="heading10c834ad8">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10c834ad8" aria-expanded="true" aria-controls="collapse10c834ad8">
+                            <span>Testing &amp; QA</span>
+                        </button>
+                    </h2>
+                    <div id="collapse10c834ad8" class="accordion-collapse collapse " aria-labelledby="heading10c834ad8" data-bs-parent="#accordionExample_31">
+                        <div class="accordion-body ">
+                            <div class="bi-faq-text">
+                                <p>Rigorous cross-browser, device, and performance testing ensures quality.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="accordion-item wow fadeInUp"  data-wow-delay="200ms" data-wow-duration="1000ms" >
+                    <h2 class="accordion-header" id="heading103fb2d75">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse103fb2d75" aria-expanded="true" aria-controls="collapse103fb2d75">
+                            <span>Deployment</span>
+                        </button>
+                    </h2>
+                    <div id="collapse103fb2d75" class="accordion-collapse collapse " aria-labelledby="heading103fb2d75" data-bs-parent="#accordionExample_31">
+                        <div class="accordion-body ">
+                            <div class="bi-faq-text">
+                                <p>We launch your site with secure hosting and domain configuration.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="accordion-item wow fadeInUp"  >
+                    <h2 class="accordion-header" id="heading10feda6ef">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10feda6ef" aria-expanded="true" aria-controls="collapse10feda6ef">
+                            <span>Post-Launch Support</span>
+                        </button>
+                    </h2>
+                    <div id="collapse10feda6ef" class="accordion-collapse collapse " aria-labelledby="heading10feda6ef" data-bs-parent="#accordionExample_31">
+                        <div class="accordion-body ">
+                            <div class="bi-faq-text">
+                                <p>We provide ongoing maintenance, updates, and performance tracking.</p>                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-e6b1c85 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e6b1c85" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-10d2b44" data-id="10d2b44" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3a2accc elementor-widget elementor-widget-bin-section-title" data-id="3a2accc" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-center">
+									<div class="sub-title text-uppercase wow fadeInRight" data-wow-delay="200ms" data-wow-duration="1000ms">
+						Creative studio					</div>
+								<h2 class="headline-title">Enabling organizations</h2>
+							</div>
+							</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-deb919e elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="deb919e" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-3d78dbf" data-id="3d78dbf" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-0e07ff2 elementor-widget elementor-widget-bin-project-item-two" data-id="0e07ff2" data-element_type="widget" data-e-type="widget" data-widget_type="bin-project-item-two.default">
+				<div class="elementor-widget-container">
+					    <div class="wow fadeInUp"   data-wow-delay="100ms" data-wow-duration="1000ms" >
+        <div class="hap-portfolio-item">
+            <div class="project-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/pro1.jpg" alt="">
+            </div>
+            <div class="project-text hap-headline">
+                <h3><a class="d-flex justify-content-between" href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/">Creative Team <i class="far fa-long-arrow-right"></i></a></h3>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-254a262" data-id="254a262" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-84aaaff elementor-widget elementor-widget-bin-project-item-two" data-id="84aaaff" data-element_type="widget" data-e-type="widget" data-widget_type="bin-project-item-two.default">
+				<div class="elementor-widget-container">
+					    <div class="wow fadeInUp"   data-wow-delay="200ms" data-wow-duration="1000ms" >
+        <div class="hap-portfolio-item">
+            <div class="project-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/pro2.jpg" alt="">
+            </div>
+            <div class="project-text hap-headline">
+                <h3><a class="d-flex justify-content-between" href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/">Power of Influencer <i class="far fa-long-arrow-right"></i></a></h3>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-1293e7e" data-id="1293e7e" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-b2f0081 elementor-widget elementor-widget-bin-project-item-two" data-id="b2f0081" data-element_type="widget" data-e-type="widget" data-widget_type="bin-project-item-two.default">
+				<div class="elementor-widget-container">
+					    <div class="wow fadeInUp"   data-wow-delay="300ms" data-wow-duration="1000ms" >
+        <div class="hap-portfolio-item">
+            <div class="project-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/pro3.jpg" alt="">
+            </div>
+            <div class="project-text hap-headline">
+                <h3><a class="d-flex justify-content-between" href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/">Digital Marketing Experts <i class="far fa-long-arrow-right"></i></a></h3>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-0a0791d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="0a0791d" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-957920e" data-id="957920e" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-21ece72 elementor-widget elementor-widget-bin-project-item-two" data-id="21ece72" data-element_type="widget" data-e-type="widget" data-widget_type="bin-project-item-two.default">
+				<div class="elementor-widget-container">
+					    <div class="wow fadeInUp"   data-wow-delay="400ms" data-wow-duration="1000ms" >
+        <div class="hap-portfolio-item">
+            <div class="project-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/pro4.jpg" alt="">
+            </div>
+            <div class="project-text hap-headline">
+                <h3><a class="d-flex justify-content-between" href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/">Creative Designers <i class="far fa-long-arrow-right"></i></a></h3>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-6694e92" data-id="6694e92" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-23933d5 elementor-widget elementor-widget-bin-project-item-two" data-id="23933d5" data-element_type="widget" data-e-type="widget" data-widget_type="bin-project-item-two.default">
+				<div class="elementor-widget-container">
+					    <div class="wow fadeInUp"   data-wow-delay="500ms" data-wow-duration="1000ms" >
+        <div class="hap-portfolio-item">
+            <div class="project-img">
+                <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/pro5.jpg" alt="">
+            </div>
+            <div class="project-text hap-headline">
+                <h3><a class="d-flex justify-content-between" href="https://themexriver.com/wp/haptic-wp/portfolio-2/portfolio-single/">Web Analysts <i class="far fa-long-arrow-right"></i></a></h3>
+            </div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-2c732b7 hap-testimonial-section elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2c732b7" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-408e3e1" data-id="408e3e1" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-6c59d15 elementor-widget elementor-widget-heading" data-id="6c59d15" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Why Businesses Choose Our Web Development Services</h2>				</div>
+				<div class="elementor-element elementor-element-cf33607 elementor-widget elementor-widget-text-editor" data-id="cf33607" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>With over 5 years of experience, we have helped hundreds of clients build their online presence.</p>								</div>
+				<div class="elementor-element elementor-element-84bfe7e elementor-widget elementor-widget-bin-testimonial-5" data-id="84bfe7e" data-element_type="widget" data-e-type="widget" data-widget_type="bin-testimonial-5.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-testimonial-content position-relative">
+        <div class="hap-testimonial-slider swiper-container">
+            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                    <div class="hap-testimonial-item d-flex align-items-center justify-content-center">
+                        <div class="testimoial-img position-relative">
+                            <img decoding="async" src="https://codexconquer.com/wp-content/uploads/2023/09/test2.png" alt="">
+                        </div>
+                        <div class="testimoial-text-author position-relative" data-background="">
+                            <div class="testimonial-desc">
+                                "They built our e-commerce site from scratch. The process was smooth, and our sales have increased by 150%!"                            </div>
+                            <div class="testimonial-author hap-headline">
+                                <h3>- Sarah J.</h3>
+                                <span>Startup Founder</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="swiper-slide">
+                    <div class="hap-testimonial-item d-flex align-items-center justify-content-center">
+                        <div class="testimoial-img position-relative">
+                            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tst2.png" alt="">
+                        </div>
+                        <div class="testimoial-text-author position-relative" data-background="">
+                            <div class="testimonial-desc">
+                                "As a small business, we needed an affordable web design solution. They delivered beyond our expectations."                            </div>
+                            <div class="testimonial-author hap-headline">
+                                <h3>- Mark T.</h3>
+                                <span>Local Business Owner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="swiper-slide">
+                    <div class="hap-testimonial-item d-flex align-items-center justify-content-center">
+                        <div class="testimoial-img position-relative">
+                            <img decoding="async" src="https://codexconquer.com/wp-content/uploads/2023/08/tm3.jpg" alt="">
+                        </div>
+                        <div class="testimoial-text-author position-relative" data-background="">
+                            <div class="testimonial-desc">
+                                "The SEO-friendly custom website they built ranks #1 for our main keywords. Highly recommended!"                            </div>
+                            <div class="testimonial-author hap-headline">
+                                <h3>- Emily C.</h3>
+                                <span>Digital Marketer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </div>
+        <div class="hap-carousel-arrow-next-prev  d-flex">
+            <div class="hap-slider-arrow d-flex justify-content-center align-items-center hap-testimonial-button-prev"><i class="far fa-long-arrow-left"></i></div>
+            <div class="hap-slider-arrow d-flex justify-content-center align-items-center hap-testimonial-button-next"><i class="far fa-long-arrow-right"></i></div>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-62c0e46 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="62c0e46" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-85987c6" data-id="85987c6" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-c0042b0 elementor-widget elementor-widget-shortcode" data-id="c0042b0" data-element_type="widget" data-e-type="widget" data-widget_type="shortcode.default">
+							<div class="elementor-shortcode">
+<div class="wpcf7 no-js" id="wpcf7-f7130-p3018-o1" lang="en-US" dir="ltr" data-wpcf7-id="7130">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/web-development/#wpcf7-f7130-p3018-o1" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="7130" /><input type="hidden" name="_wpcf7_version" value="6.1.5" /><input type="hidden" name="_wpcf7_locale" value="en_US" /><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f7130-p3018-o1" /><input type="hidden" name="_wpcf7_container_post" value="3018" /><input type="hidden" name="_wpcf7_posted_data_hash" value="" />
+</fieldset>
+<div class="hap-contact-form">
+	<div class="row">
+		<div class="col-md-6">
+			<span class="wpcf7-form-control-wrap" data-name="text-633"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Name" value="" type="text" name="text-633" /></span>
+		</div>
+		<div class="col-md-6">
+			<span class="wpcf7-form-control-wrap" data-name="text-633"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Email" value="" type="email" name="text-633" /></span>
+		</div>	
+		<div class="col-md-12">
+			<div class="hap-contact-select">
+				<span class="wpcf7-form-control-wrap" data-name="menu-649"><select class="wpcf7-form-control wpcf7-select" aria-invalid="false" name="menu-649"><option value="Your Business Type">Your Business Type</option><option value="Startup">Startup</option><option value="Small Business">Small Business</option><option value="Enterprise">Enterprise</option><option value="Other">Other</option></select></span>
+			</div>
+		</div>
+		<div class="col-md-12">
+			<span class="wpcf7-form-control-wrap" data-name="textarea-691"><textarea cols="40" rows="10" maxlength="2000" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Tell us about your project..." name="textarea-691"></textarea></span>
+		</div>
+		<div class="col-md-12">
+			<button>Schedule Your Free Consultation Today</button>
+		</div>
+	</div>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+</div>
+						</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-a447387" data-id="a447387" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-2d1fe2a elementor-widget elementor-widget-bin-section-title" data-id="2d1fe2a" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-left">
+								<h2 class="headline-title">Let's Build Your Dream Website</h2>
+									<p>Schedule your free, no-obligation consultation with our expert developers today.</p>
+							</div>
+							</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-5a85cda elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="5a85cda" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1d84116" data-id="1d84116" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-1355c2a elementor-widget elementor-widget-bin-section-title" data-id="1355c2a" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="hap-section-title bins-text hap-headline pera-content text-center">
+								<h2 class="headline-title">Topics Will Enhance <br> Your Skills</h2>
+							</div>
+							</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-1d7e1c3 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="1d7e1c3" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-4d91816" data-id="4d91816" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-91ed818 elementor-widget elementor-widget-bin-topic-item" data-id="91ed818" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="200ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://codexconquer.com/wp-content/uploads/2026/01/istockphoto-1503858430-612x612-1.jpg" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">web design</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-cbe191d" data-id="cbe191d" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-83d433f elementor-widget elementor-widget-bin-topic-item" data-id="83d433f" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="250ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tc2.png" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">html 5</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-bc79e0a" data-id="bc79e0a" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f66ca5b elementor-widget elementor-widget-bin-topic-item" data-id="f66ca5b" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="300ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tc3.png" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">WordPress</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-2059810" data-id="2059810" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-7f71b24 elementor-widget elementor-widget-bin-topic-item" data-id="7f71b24" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="350ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tc4.png" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">react</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-cd41068" data-id="cd41068" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-7b05ef2 elementor-widget elementor-widget-bin-topic-item" data-id="7b05ef2" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="400ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tc5.png" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">CSS 3</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-16 elementor-top-column elementor-element elementor-element-b199a5e" data-id="b199a5e" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-4cb1d4e elementor-widget elementor-widget-bin-topic-item" data-id="4cb1d4e" data-element_type="widget" data-e-type="widget" data-widget_type="bin-topic-item.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-topic-item text-center wow fadeInUp"  data-wow-delay="500ms" data-wow-duration="1000ms" >
+        <div class="inner-img">
+            <img decoding="async" src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/tc6.png" alt="">
+        </div>
+        <div class="inner-text text-uppercase">
+            <a href="#">JavaScript</a>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+			</div><!-- #main -->
+
+<div class="clearfix"></div>
+
+
+</div><!-- #page -->
+											<div data-elementor-type="wp-post" data-elementor-id="8512" class="elementor elementor-8512" data-elementor-post-type="binsro_template">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-4283e52 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="4283e52" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-14d69c4a" data-id="14d69c4a" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-8218b8e elementor-widget elementor-widget-bin-insta-gall-effect" data-id="8218b8e" data-element_type="widget" data-e-type="widget" data-widget_type="bin-insta-gall-effect.default">
+				<div class="elementor-widget-container">
+						<section id="hap-gallery" class="hap-gallery-section">
+		<div class="hap-gallery-slide">
+			<div class="swiper-wrapper">
+                				<div class="swiper-slide">
+					<div class="hap-gallery-item">
+						<img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins5.jpg" alt="">
+						<div class="overlay-box d-flex justify-content-center align-items-center">
+							<a href="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins5.jpg" class="lightbox-image plus fab fa-instagram"></a>
+						</div>
+					</div>
+				</div>
+                				<div class="swiper-slide">
+					<div class="hap-gallery-item">
+						<img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins4.jpg" alt="">
+						<div class="overlay-box d-flex justify-content-center align-items-center">
+							<a href="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins4.jpg" class="lightbox-image plus fab fa-instagram"></a>
+						</div>
+					</div>
+				</div>
+                				<div class="swiper-slide">
+					<div class="hap-gallery-item">
+						<img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins3.jpg" alt="">
+						<div class="overlay-box d-flex justify-content-center align-items-center">
+							<a href="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins3.jpg" class="lightbox-image plus fab fa-instagram"></a>
+						</div>
+					</div>
+				</div>
+                				<div class="swiper-slide">
+					<div class="hap-gallery-item">
+						<img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins2.jpg" alt="">
+						<div class="overlay-box d-flex justify-content-center align-items-center">
+							<a href="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins2.jpg" class="lightbox-image plus fab fa-instagram"></a>
+						</div>
+					</div>
+				</div>
+                				<div class="swiper-slide">
+					<div class="hap-gallery-item">
+						<img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins1.jpg" alt="">
+						<div class="overlay-box d-flex justify-content-center align-items-center">
+							<a href="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ins1.jpg" class="lightbox-image plus fab fa-instagram"></a>
+						</div>
+					</div>
+				</div>
+                			</div>
+		</div>
+	</section>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-99221a4 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="99221a4" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ddaf0b5" data-id="ddaf0b5" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-7b1fdf7 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="7b1fdf7" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-a6cf97c" data-id="a6cf97c" data-element_type="column" data-e-type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-0204cd9 elementor-widget__width-auto elementor-widget elementor-widget-bin-section-title" data-id="0204cd9" data-element_type="widget" data-e-type="widget" data-widget_type="bin-section-title.default">
+				<div class="elementor-widget-container">
+										<div class="bi-section-title-1 headline pera-content text-left">
+								<h2 class="tx-split-text split-in-right">Looking for a Design Partner?</h2>
+
+							</div>
+							</div>
+				</div>
+				<div class="elementor-element elementor-element-ec5258d elementor-widget__width-auto elementor-widget elementor-widget-binsro-button-4" data-id="ec5258d" data-element_type="widget" data-e-type="widget" data-widget_type="binsro-button-4.default">
+				<div class="elementor-widget-container">
+									<div class="bi-btn-4 text-uppercase wow fadeInRight text-left" data-wow-delay="400ms"
+			data-wow-duration="1000ms">
+			<a href="https://codexconquer.com/contactus/" target="_blank" rel="nofollow"> <span></span>
+				get started  <span
+					class="d-flex justify-content-center align-items-center"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 9.5L8.25 8.25H0V5.75H8.25L7 4.5V0.75L13.25 7L7 13.25V9.5Z" fill="white"></path></svg></span></a>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-f246fb7 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="f246fb7" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ff0c813" data-id="ff0c813" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-a896b8c elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="a896b8c" data-element_type="section" data-e-type="section">
+							<div class="elementor-background-overlay"></div>
+							<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-9986b96" data-id="9986b96" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f8c6bf4 elementor-widget elementor-widget-image" data-id="f8c6bf4" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+															<img src="https://codexconquer.com/wp-content/uploads/elementor/thumbs/IMG_0826-ri100l4nmpbmnq639bvhwobemtgk130rzmxljbrcqk.png" title="IMG_0826" alt="IMG_0826" loading="lazy" />															</div>
+				<div class="elementor-element elementor-element-6e0779e elementor-widget elementor-widget-bin-heading-title" data-id="6e0779e" data-element_type="widget" data-e-type="widget" data-widget_type="bin-heading-title.default">
+				<div class="elementor-widget-container">
+					
+        <div class="headline">
+        <h2 class="elementor-heading-title elementor-size-default">CodeXConquer</h2>        </div>
+
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-ac159b9 elementor-widget-mobile__width-initial elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="ac159b9" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p style="text-align: left;">We turn complex ideas into powerful web solutions through clean code, smart design, and scalable technologies and innovation</p>								</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-5e1dd6c" data-id="5e1dd6c" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-07ada9c elementor-widget elementor-widget-bin-heading-title" data-id="07ada9c" data-element_type="widget" data-e-type="widget" data-widget_type="bin-heading-title.default">
+				<div class="elementor-widget-container">
+					
+        <div class="headline">
+        <h2 class="elementor-heading-title elementor-size-default">SERVICES</h2>        </div>
+
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-1545a70 elementor-widget elementor-widget-bin-menu-list" data-id="1545a70" data-element_type="widget" data-e-type="widget" data-widget_type="bin-menu-list.default">
+				<div class="elementor-widget-container">
+					    <div class="bi-footer-widget headline pera-content ul-li-block">
+        <div class="menu-widget">
+            <ul>
+                                    <li><a href="https://codexconquer.com/digital-marketing/">Digital Marketing</a></li>
+                                    <li><a href="https://codexconquer.com/web-development/">Web Development </a></li>
+                                    <li><a href="https://codexconquer.com/app-development/">App Development</a></li>
+                                    <li><a href="https://codexconquer.com/ui-ux-design/">UI/UX Design</a></li>
+                                    <li><a href="https://codexconquer.com/onlinecourses/">Online Courses</a></li>
+                            </ul>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-e4c5628" data-id="e4c5628" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-0386caa elementor-widget elementor-widget-bin-heading-title" data-id="0386caa" data-element_type="widget" data-e-type="widget" data-widget_type="bin-heading-title.default">
+				<div class="elementor-widget-container">
+					
+        <div class="headline">
+        <h2 class="elementor-heading-title elementor-size-default">QUICK LINKS</h2>        </div>
+
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-a88434e elementor-widget elementor-widget-bin-menu-list" data-id="a88434e" data-element_type="widget" data-e-type="widget" data-widget_type="bin-menu-list.default">
+				<div class="elementor-widget-container">
+					    <div class="bi-footer-widget headline pera-content ul-li-block">
+        <div class="menu-widget">
+            <ul>
+                                    <li><a href="https://codexconquer.com/">Home</a></li>
+                                    <li><a href="https://codexconquer.com/about/">About us</a></li>
+                                    <li><a href="https://codexconquer.com/contactus/">Contact Us</a></li>
+                                    <li><a href="https://codexconquer.com/terms-conditions/">Terms &amp; Conditions</a></li>
+                                    <li><a href="https://codexconquer.com/privacypolicy/">Privacy Policy</a></li>
+                                    <li><a href="https://codexconquer.com/faqs/">FAQs</a></li>
+                            </ul>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-18a9485" data-id="18a9485" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-60a2742 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="60a2742" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">subscribe</h2>				</div>
+				<div class="elementor-element elementor-element-d534db6 elementor-widget elementor-widget-text-editor" data-id="d534db6" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<div class="elementor-element elementor-element-2a68ba79 elementor-widget elementor-widget-text-editor" data-id="2a68ba79" data-element_type="widget" data-widget_type="text-editor.default"><p>Stay updated with the latest news, insights, and updates from CodexConquer.</p></div><div class="elementor-element elementor-element-32751875 elementor-widget__width-auto elementor-widget elementor-widget-heading" data-id="32751875" data-element_type="widget" data-widget_type="heading.default"> </div>								</div>
+				<div class="elementor-element elementor-element-a30b045 elementor-widget-tablet__width-initial elementor-widget-mobile__width-initial elementor-widget elementor-widget-heading" data-id="a30b045" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h2 class="elementor-heading-title elementor-size-default">Trending services</h2>				</div>
+				<div class="elementor-element elementor-element-8240669 elementor-widget elementor-widget-bin-trending-service" data-id="8240669" data-element_type="widget" data-e-type="widget" data-widget_type="bin-trending-service.default">
+				<div class="elementor-widget-container">
+					    <div class="hap-footer-widget">
+        <div class="tranding-service ul-li">
+            <ul>
+                                <li><a href="https://codexconquer.com/web-development/"><img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic8.png" alt=""></a></li>
+                                <li><a href="https://codexconquer.com/web-development/"><img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic9.png" alt=""></a></li>
+                                <li><a href="https://codexconquer.com/web-development/"><img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic10.png" alt=""></a></li>
+                                <li><a href="https://codexconquer.com/web-development/"><img src="https://themexriver.com/wp/haptic-wp/wp-content/uploads/2023/08/ic11.png" alt=""></a></li>
+                            </ul>
+        </div>
+    </div>
+    				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-ca69923 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="ca69923" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-19b2415" data-id="19b2415" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d1e9791 elementor-widget elementor-widget-bin-footer-social" data-id="d1e9791" data-element_type="widget" data-e-type="widget" data-widget_type="bin-footer-social.default">
+				<div class="elementor-widget-container">
+					        <div class="bi-footer-social-content ul-li">
+        <ul>
+                        <li><a href="https://www.facebook.com/share/1AZMKNj8KF/?mibextid=wwXIfr"><i aria-hidden="true" class="fab fa-facebook-f"></i> Facebook </a></li>
+                        <li><a href="https://x.com/CodexConquer"><i aria-hidden="true" class="fab fa-twitter"></i> Twitter </a></li>
+                        <li><a href="https://www.linkedin.com/company/codexconquer/"><i aria-hidden="true" class="fab fa-linkedin-in"></i> Linkedin </a></li>
+                        <li><a href="https://www.instagram.com/codexconquer/"><i aria-hidden="true" class="fab fa-instagram"></i> Instagram </a></li>
+                        <li><a href="https://youtube.com/@codexquestmedia?si=ineexZe90bxod2pF"><i aria-hidden="true" class="fab fa-youtube"></i> YouTube </a></li>
+                    </ul>
+    </div>
+        				</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-675188d elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="675188d" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-d0ea008" data-id="d0ea008" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-ff872b1 elementor-widget elementor-widget-bin-heading-title" data-id="ff872b1" data-element_type="widget" data-e-type="widget" data-widget_type="bin-heading-title.default">
+				<div class="elementor-widget-container">
+					
+        <div class="headline">
+        <h2 class="elementor-heading-title elementor-size-default">© 2023-2025 CodexConquer. All Rights Reserved.​</h2>        </div>
+
+					</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+						<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/haptic/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				const lazyloadRunObserver = () => {
+					const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+					const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+						entries.forEach( ( entry ) => {
+							if ( entry.isIntersecting ) {
+								let lazyloadBackground = entry.target;
+								if( lazyloadBackground ) {
+									lazyloadBackground.classList.add( 'e-lazyloaded' );
+								}
+								lazyloadBackgroundObserver.unobserve( entry.target );
+							}
+						});
+					}, { rootMargin: '200px 0px 200px 0px' } );
+					lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+						lazyloadBackgroundObserver.observe( lazyloadBackground );
+					} );
+				};
+				const events = [
+					'DOMContentLoaded',
+					'elementor/lazyload/observe',
+				];
+				events.forEach( ( event ) => {
+					document.addEventListener( event, lazyloadRunObserver );
+				} );
+			</script>
+				<script>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	
+<div id="photoswipe-fullscreen-dialog" class="pswp" tabindex="-1" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Full screen image">
+	<div class="pswp__bg"></div>
+	<div class="pswp__scroll-wrap">
+		<div class="pswp__container">
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+			<div class="pswp__item"></div>
+		</div>
+		<div class="pswp__ui pswp__ui--hidden">
+			<div class="pswp__top-bar">
+				<div class="pswp__counter"></div>
+				<button class="pswp__button pswp__button--zoom" aria-label="Zoom in/out"></button>
+				<button class="pswp__button pswp__button--fs" aria-label="Toggle fullscreen"></button>
+				<button class="pswp__button pswp__button--share" aria-label="Share"></button>
+				<button class="pswp__button pswp__button--close" aria-label="Close (Esc)"></button>
+				<div class="pswp__preloader">
+					<div class="pswp__preloader__icn">
+						<div class="pswp__preloader__cut">
+							<div class="pswp__preloader__donut"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+				<div class="pswp__share-tooltip"></div>
+			</div>
+			<button class="pswp__button pswp__button--arrow--left" aria-label="Previous (arrow left)"></button>
+			<button class="pswp__button pswp__button--arrow--right" aria-label="Next (arrow right)"></button>
+			<div class="pswp__caption">
+				<div class="pswp__caption__center"></div>
+			</div>
+		</div>
+	</div>
+</div>
+<script type="text/template" id="tmpl-variation-template">
+	<div class="woocommerce-variation-description">{{{ data.variation.variation_description }}}</div>
+	<div class="woocommerce-variation-price">{{{ data.variation.price_html }}}</div>
+	<div class="woocommerce-variation-availability">{{{ data.variation.availability_html }}}</div>
+</script>
+<script type="text/template" id="tmpl-unavailable-variation-template">
+	<p role="alert">Sorry, this product is unavailable. Please choose a different combination.</p>
+</script>
+<link rel='stylesheet' id='wc-blocks-style-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=wc-10.5.2' media='all' />
+<link rel='stylesheet' id='elementor-post-3496-css' href='https://codexconquer.com/wp-content/uploads/elementor/css/post-3496.css?ver=1771702882' media='all' />
+<link rel='stylesheet' id='elementor-post-8512-css' href='https://codexconquer.com/wp-content/uploads/elementor/css/post-8512.css?ver=1771702882' media='all' />
+<link rel='stylesheet' id='photoswipe-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=10.5.2' media='all' />
+<link rel='stylesheet' id='photoswipe-default-skin-css' href='https://codexconquer.com/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=10.5.2' media='all' />
+<script src="https://codexconquer.com/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1" id="wp-hooks-js"></script>
+<script src="https://codexconquer.com/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.5" id="swv-js"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/codexconquer.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.5" id="contact-form-7-js"></script>
+<script id="hostinger-reach-subscription-block-view-js-extra">
+var hostinger_reach_subscription_block_data = {"endpoint":"https://codexconquer.com/wp-json/hostinger-reach/v1/contact","nonce":"9477d6e89a","translations":{"thanks":"Thanks for subscribing.","error":"Something went wrong. Please try again."}};
+//# sourceURL=hostinger-reach-subscription-block-view-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription-view.js?ver=1771702687" id="hostinger-reach-subscription-block-view-js"></script>
+<script src="https://codexconquer.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0" id="imagesloaded-js"></script>
+<script src="https://codexconquer.com/wp-includes/js/masonry.min.js?ver=4.2.2" id="masonry-js"></script>
+<script src="https://codexconquer.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3" id="jquery-ui-core-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/bootstrap.bundle.min.js?ver=1.0" id="bootstrap-bundle-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/appear.js?ver=1.0" id="appear-js-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/swiper-bundle.min.js?ver=1.0" id="swiper-bundle-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/jquery.marquee.min.js?ver=1.0" id="marquee-text-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/counter.js?ver=1.0" id="counter-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/gsap.min.js?ver=1.0" id="gsap-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/jquery.filterizr.js?ver=1.0" id="filterizr-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/knob.js?ver=1.0" id="knob-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/jquery.meanmenu.min.js?ver=1.0" id="jquery-meanmenu-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/touchspin.js?ver=1.0" id="touchspin-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/parallax.min.js?ver=1.0" id="parallax-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/parallax-scroll.js?ver=1.0" id="parallax-scroll-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/jquery.magnific-popup.min.js?ver=1.0" id="magnific-popup-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/hover-revel.js?ver=1.0" id="hover-revel-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/jquery.counterup.min.js?ver=1.0" id="counterup-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/waypoints.min.js?ver=1.0" id="waypoints-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/ScrollTrigger.min.js?ver=1.0" id="scrollTrigger-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/ScrollToPlugin.min.js?ver=1.0" id="scrollToPlugin-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/ScrollSmoother.min.js?ver=1.0" id="scrollSmoother-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/tilt.jquery.min.js?ver=1.0" id="tilt-jquery-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/SplitText.min.js?ver=1.0" id="splitText-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/wow.min.js?ver=1.0" id="wow-js"></script>
+<script src="https://codexconquer.com/wp-content/themes/haptic/assets/js/script.js?ver=1.2" id="binsro-main-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=10.5.2" id="sourcebuster-js-js"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://codexconquer.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=10.5.2" id="wc-order-attribution-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.5" id="elementor-webpack-runtime-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=3.35.5" id="elementor-frontend-modules-js"></script>
+<script id="elementor-frontend-js-extra">
+var EAELImageMaskingConfig = {"svg_dir_url":"https://codexconquer.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/img/image-masking/svg-shapes/"};
+//# sourceURL=elementor-frontend-js-extra
+</script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":true},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":true},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":true}},"hasCustomBreakpoints":true},"version":"3.35.5","is_static":false,"experimentalFeatures":{"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"theme_builder_v2":true,"e_pro_free_trial_popup":true,"nested-elements":true,"home_screen":true,"global_classes_should_enforce_capabilities":true,"e_variables":true,"cloud-library":true,"e_opt_in_v4_page":true,"e_components":true,"e_interactions":true,"e_editor_one":true,"import-export-customization":true,"mega-menu":true,"e_pro_variables":true},"urls":{"assets":"https:\/\/codexconquer.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/codexconquer.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/codexconquer.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"79df593495"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_mobile_extra","viewport_tablet","viewport_tablet_extra","viewport_laptop","viewport_widescreen"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","woocommerce_notices_elements":[]},"post":{"id":3018,"title":"Web%20Development%20%E2%80%93%20codexconquer.com","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=3.35.5" id="elementor-frontend-js"></script>
+<script id="eael-general-js-extra">
+var localize = {"ajaxurl":"https://codexconquer.com/wp-admin/admin-ajax.php","nonce":"8cf066848b","i18n":{"added":"Added ","compare":"Compare","loading":"Loading..."},"eael_translate_text":{"required_text":"is a required field","invalid_text":"Invalid","billing_text":"Billing","shipping_text":"Shipping","fg_mfp_counter_text":"of"},"page_permalink":"https://codexconquer.com/web-development/","cart_redirectition":"no","cart_page_url":"https://codexconquer.com/?page_id=8","el_breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":true},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":true},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":true},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":true}}};
+//# sourceURL=eael-general-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/essential-addons-for-elementor-lite/assets/front-end/js/view/general.min.js?ver=6.5.11" id="eael-general-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/pro-elements/assets/js/webpack-pro.runtime.min.js?ver=3.35.0" id="elementor-pro-webpack-runtime-js"></script>
+<script id="elementor-pro-frontend-js-before">
+var ElementorProFrontendConfig = {"ajaxurl":"https:\/\/codexconquer.com\/wp-admin\/admin-ajax.php","nonce":"6ef5fc66bd","urls":{"assets":"https:\/\/codexconquer.com\/wp-content\/plugins\/pro-elements\/assets\/","rest":"https:\/\/codexconquer.com\/wp-json\/"},"settings":{"lazy_load_background_images":true},"popup":{"hasPopUps":false},"shareButtonsNetworks":{"facebook":{"title":"Facebook","has_counter":true},"twitter":{"title":"Twitter"},"linkedin":{"title":"LinkedIn","has_counter":true},"pinterest":{"title":"Pinterest","has_counter":true},"reddit":{"title":"Reddit","has_counter":true},"vk":{"title":"VK","has_counter":true},"odnoklassniki":{"title":"OK","has_counter":true},"tumblr":{"title":"Tumblr"},"digg":{"title":"Digg"},"skype":{"title":"Skype"},"stumbleupon":{"title":"StumbleUpon","has_counter":true},"mix":{"title":"Mix"},"telegram":{"title":"Telegram"},"pocket":{"title":"Pocket","has_counter":true},"xing":{"title":"XING","has_counter":true},"whatsapp":{"title":"WhatsApp"},"email":{"title":"Email"},"print":{"title":"Print"},"x-twitter":{"title":"X"},"threads":{"title":"Threads"}},"woocommerce":{"menu_cart":{"cart_page_url":"https:\/\/codexconquer.com\/?page_id=8","checkout_page_url":"https:\/\/codexconquer.com\/?page_id=9","fragments_nonce":"2fcd81970c"}},"facebook_sdk":{"lang":"en_US","app_id":""},"lottie":{"defaultAnimationUrl":"https:\/\/codexconquer.com\/wp-content\/plugins\/pro-elements\/modules\/lottie\/assets\/animations\/default.json"}};
+//# sourceURL=elementor-pro-frontend-js-before
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=3.35.0" id="elementor-pro-frontend-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=3.35.0" id="pro-elements-handlers-js"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.min.js?ver=2.7.2-wc.10.5.2" id="wc-flexslider-js" defer data-wp-strategy="defer"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.min.js?ver=4.1.1-wc.10.5.2" id="wc-photoswipe-js" defer data-wp-strategy="defer"></script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.min.js?ver=4.1.1-wc.10.5.2" id="wc-photoswipe-ui-default-js" defer data-wp-strategy="defer"></script>
+<script src="https://codexconquer.com/wp-includes/js/underscore.min.js?ver=1.13.7" id="underscore-js"></script>
+<script id="wp-util-js-extra">
+var _wpUtilSettings = {"ajax":{"url":"/wp-admin/admin-ajax.php"}};
+//# sourceURL=wp-util-js-extra
+</script>
+<script src="https://codexconquer.com/wp-includes/js/wp-util.min.js?ver=6.9.1" id="wp-util-js"></script>
+<script id="wc-add-to-cart-variation-js-extra">
+var wc_add_to_cart_variation_params = {"wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_no_matching_variations_text":"Sorry, no products matched your selection. Please choose a different combination.","i18n_make_a_selection_text":"Please select some product options before adding this product to your cart.","i18n_unavailable_text":"Sorry, this product is unavailable. Please choose a different combination.","i18n_reset_alert_text":"Your selection has been reset. Please select some product options before adding this product to your cart."};
+//# sourceURL=wc-add-to-cart-variation-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart-variation.min.js?ver=10.5.2" id="wc-add-to-cart-variation-js" defer data-wp-strategy="defer"></script>
+<script id="wc-single-product-js-extra">
+var wc_single_product_params = {"i18n_required_rating_text":"Please select a rating","i18n_rating_options":["1 of 5 stars","2 of 5 stars","3 of 5 stars","4 of 5 stars","5 of 5 stars"],"i18n_product_gallery_trigger_text":"View full-screen image gallery","review_rating_required":"yes","flexslider":{"rtl":false,"animation":"slide","smoothHeight":true,"directionNav":false,"controlNav":"thumbnails","slideshow":false,"animationSpeed":500,"animationLoop":false,"allowOneSlide":false},"zoom_enabled":"","zoom_options":[],"photoswipe_enabled":"1","photoswipe_options":{"shareEl":false,"closeOnScroll":false,"history":false,"hideAnimationDuration":0,"showAnimationDuration":0},"flexslider_enabled":"1"};
+//# sourceURL=wc-single-product-js-extra
+</script>
+<script src="https://codexconquer.com/wp-content/plugins/woocommerce/assets/js/frontend/single-product.min.js?ver=10.5.2" id="wc-single-product-js" defer data-wp-strategy="defer"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://codexconquer.com/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=https://codexconquer.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+</body>
+</html>
+
+
+<!-- Page cached by LiteSpeed Cache 7.7 on 2026-03-05 13:31:10 -->

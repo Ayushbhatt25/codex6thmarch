@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Tailwind v4 entry point */
+@import "tailwindcss";
+
+/* ---- Custom Theme Tokens (v4 replaces tailwind.config.js theme) ---- */
+@theme {
+  --color-ink: #0a0a0a;
+  --color-ink-light: #111111;
+  --color-ink-mid: #1a1a1a;
+  --color-cream: #f5f0e8;
+  --color-cream-dark: #e8e0d0;
+  --color-electric-blue: #2563eb;
+  --color-neon-purple: #7c3aed;
+  --color-accent: #c8ff00;
+  --color-accent-hover: #b3e600;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --background-image-primary-gradient: linear-gradient(135deg, #2563eb, #7c3aed);
+}
+
+/* ---- Base styles ---- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (pointer: fine) {
+    body {
+      background-color: #0a0a0a;
+      color: #f5f0e8;
+      font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+      overflow-x: hidden;
+      cursor: none;
+    }
+  }
+
+  @media (pointer: coarse) {
+    body {
+      background-color: #0a0a0a;
+      color: #f5f0e8;
+      font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+      overflow-x: hidden;
+      cursor: auto !important;
+    }
+  }
+
+  /* Light theme tokens & base */
+  html.theme-light {
+    --color-ink: #020617;
+    --color-ink-light: #111827;
+    --color-ink-mid: #e5f2ff;
+    --color-cream: #020617;
+    --color-cream-dark: #111827;
+    --color-accent: #ef4444;
+    --color-accent-hover: #dc2626;
+    /* red accent in light theme */
+  }
+
+  html.theme-light body {
+    background-color: transparent;
+    color: #020617;
+  }
+
+  @media (pointer: fine) {
+    * {
+      cursor: none !important;
+    }
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+}
+
+/* ---- Noise Grain Overlay ---- */
+body::before {
+  content: '';
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 128px 128px;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 9999;
+  animation: grain 0.4s steps(1) infinite;
+}
+
+html.theme-light body::before {
+  opacity: 0.18;
+}
+
+/* ---- Light theme: full-site gradient background ---- */
+html.theme-light #app-shell {
+  background: #ffffff;
+}
+
+/* Frosted content over gradient */
+html.theme-light section {
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Hero background image — hidden in dark mode, visible in light mode only */
+.hero-bg-image {
+  display: none;
+}
+
+html.theme-light .hero-bg-image {
+  display: block;
+}
+
+/* Hero section manages its own background — exempt from global frosted glass */
+html.theme-light .hero-shell {
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Navbar & footer shells (when present) */
+html.theme-light .navbar-shell {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+html.theme-light .navbar-shell.navbar-scrolled {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+html.theme-light .footer-shell {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* Contact section light-mode adjustments */
+html.theme-light .contact-panel {
+  background: rgba(255, 255, 255, 0.96);
+}
+
+html.theme-light .contact-image-overlay {
+  background: linear-gradient(to top, rgba(15, 23, 42, 0.35), transparent 55%);
+}
+
+/* Navbar text – pure black in light theme */
+html.theme-light .navbar-shell a {
+  color: #000000;
+}
+
+html.theme-light .navbar-shell a:hover {
+  color: #000000;
+}
+
+html.theme-light .navbar-shell .text-accent {
+  color: var(--color-accent);
+}
+
+html.theme-light .navbar-shell button {
+  color: #000000;
+  border-color: rgba(0, 0, 0, 0.25);
+}
+
+/* Footer text – pure black in light theme */
+html.theme-light .footer-shell,
+html.theme-light .footer-shell p,
+html.theme-light .footer-shell a,
+html.theme-light .footer-shell span {
+  color: #000000;
+}
+
+html.theme-light .footer-shell h4,
+html.theme-light .footer-shell .font-black {
+  color: #000000;
+}
+
+html.theme-light .footer-shell a:hover {
+  color: var(--color-accent);
+}
+
+/* All text-cream/xx and muted text → pure black in light theme */
+html.theme-light [class*="text-cream"] {
+  color: #000000 !important;
+}
+
+/* Hero has a dark image overlay — keep all text white/visible */
+html.theme-light .hero-shell [class*="text-cream"],
+html.theme-light .hero-shell h1 {
+  color: #ffffff !important;
+}
+
+/* Non-accent spans stay white */
+html.theme-light .hero-shell span:not([class*="text-accent"]):not([class*="bg-accent"]) {
+  color: #ffffff !important;
+}
+
+html.theme-light .hero-shell p {
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+
+html.theme-light .hero-shell [class*="border-cream"] {
+  border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Services section specific light-mode adjustments */
+html.theme-light #services {
+  background: #0a192f !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Restore cream text colors in services for light theme */
+html.theme-light #services .text-cream {
+  color: #f5f0e8 !important;
+}
+
+html.theme-light #services .text-cream\/40 {
+  color: rgba(245, 240, 232, 0.4) !important;
+}
+
+html.theme-light #services .text-cream\/50 {
+  color: rgba(245, 240, 232, 0.5) !important;
+}
+
+html.theme-light #services .text-cream\/35 {
+  color: rgba(245, 240, 232, 0.35) !important;
+}
+
+html.theme-light #services .text-cream\/70 {
+  color: rgba(245, 240, 232, 0.7) !important;
+}
+
+html.theme-light #services .text-cream\/45 {
+  color: rgba(245, 240, 232, 0.45) !important;
+}
+
+/* Fix arrow hover text color over accent background */
+html.theme-light #services .group:hover .group-hover\:text-ink {
+  color: #ffffff !important;
+}
+
+/* Dark cards become light in white theme */
+html.theme-light .glass-dark {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(15, 23, 42, 0.08);
+  box-shadow: 0 18px 60px rgba(15, 23, 42, 0.18);
+}
+
+/* Pricing pills – no grey fill, pure black text in light theme */
+html.theme-light .pricing-pill {
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  color: #000000;
+}
+
+html.theme-light .pricing-headline {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: rgba(15, 23, 42, 0.4);
+  color: #e5f2ff;
+}
+
+@keyframes site-bg-pan {
+  0% {
+    transform: scale(1.06) translate3d(-2%, -1%, 0);
+  }
+
+  50% {
+    transform: scale(1.03) translate3d(1%, 2%, 0);
+  }
+
+  100% {
+    transform: scale(1.06) translate3d(-1%, -2%, 0);
+  }
+}
+
+@keyframes grain {
+
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  10% {
+    transform: translate(-2%, -3%);
+  }
+
+  20% {
+    transform: translate(3%, 2%);
+  }
+
+  30% {
+    transform: translate(-1%, 3%);
+  }
+
+  40% {
+    transform: translate(3%, -1%);
+  }
+
+  50% {
+    transform: translate(-3%, 2%);
+  }
+
+  60% {
+    transform: translate(2%, -3%);
+  }
+
+  70% {
+    transform: translate(-2%, 1%);
+  }
+
+  80% {
+    transform: translate(3%, 3%);
+  }
+
+  90% {
+    transform: translate(-1%, -2%);
+  }
+}
+
+/* ---- Custom Cursor ---- */
+.cursor-dot {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: #c8ff00;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, background 0.2s;
+}
+
+.cursor-ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid rgba(200, 255, 0, 0.5);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s ease, height 0.3s ease, border-color 0.3s ease;
+}
+
+.cursor-hover .cursor-dot {
+  width: 12px;
+  height: 12px;
+}
+
+.cursor-hover .cursor-ring {
+  width: 60px;
+  height: 60px;
+  border-color: rgba(200, 255, 0, 0.8);
+}
+
+/* Accent overrides for light theme (use red instead of neon green) */
+html.theme-light ::selection {
+  background: rgba(239, 68, 68, 0.16);
+  color: #020617;
+}
+
+html.theme-light .cursor-dot {
+  background: var(--color-accent);
+}
+
+html.theme-light .cursor-ring {
+  border-color: rgba(239, 68, 68, 0.5);
+}
+
+html.theme-light .cursor-hover .cursor-ring {
+  border-color: rgba(239, 68, 68, 0.9);
+}
+
+html.theme-light ::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* ---- Marquee ---- */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 30s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---- Section divider line ---- */
+.section-line {
+  width: 100%;
+  height: 1px;
+  background: rgba(245, 240, 232, 0.08);
+}
+
+/* ---- Gradient text ---- */
+.text-gradient {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+/* ---- Card glass dark ---- */
+.glass-dark {
+  background: rgba(26, 26, 26, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(245, 240, 232, 0.08);
+}
+
+/* ---- Hover lift ---- */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+}
+
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-hover);
+}
